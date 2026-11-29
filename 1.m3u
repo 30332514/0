@@ -142,6 +142,9 @@ https://live-evg7.tv360.bitel.com.pe/bitel/santarosaSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Neo TV" tvg-logo="https://i.postimg.cc/0N3CkChK/Neo-TV.jpg" group-title="Generalistas" tvg-name="Neo TV",Neo TV
 https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Lider TV" tvg-logo="https://i.postimg.cc/7Y6wmP9m/Lider-TV.jpg" group-title="Generalistas" tvg-name="Lider TV",Lider TV
+https://chankillo.agenciastreaming.com/lidertv/index.m3u8
+
 #EXTINF:-1 tvg-id="TEVESUR" tvg-logo="https://i.postimg.cc/7LMjL65h/TEVESUR.jpg" group-title="Generalistas" tvg-name="TEVESUR",TEVESUR
 https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 
