@@ -108,6 +108,9 @@ https://srt.grupolimalive.com:8081/oasistv/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="TV Norte" tvg-logo="https://i.postimg.cc/Jzy54q6L/TV-Norte.png" group-title="Generalistas" tvg-name="TV Norte",TV Norte
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Piura TV" tvg-logo="https://i.postimg.cc/Jh4b2wmM/Piura-TV.jpg" group-title="Generalistas" tvg-name="Piura TV",Piura TV
+https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CTC" tvg-logo="https://i.postimg.cc/QMJytGDP/CTC.jpg" group-title="Generalistas" tvg-name="CTC",CTC
 https://live-evg7.tv360.bitel.com.pe/bitel/ctc/playlist.m3u8
 
