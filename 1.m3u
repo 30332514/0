@@ -66,6 +66,9 @@ https://live.obslivestream.com/conecta2/index.m3u8
 #EXTINF:-1 tvg-id="Trivu" tvg-logo="https://i.imgur.com/QrUYjOS.png" group-title="Generalistas" tvg-name="Trivu",Trivu
 https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103_output_0.m3u8
 
+#EXTINF:-1 tvg-id="ALACOCINA TV" tvg-logo="https://i.postimg.cc/pdPFZ7fR/Alacocina-Tv.jpg" group-title="Generalistas" tvg-name="ALACOCINA TV",ALACOCINA TV
+https://live-evg13.tv360.bitel.com.pe/bitel_alacocina/alacocinaSRT-TRA_abr/bitel_alacocina/alacocinaSRT-TRA_360p/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Rumbo Minero" tvg-logo="https://i.postimg.cc/6QQQTNVM/Rumbo-Minero.jpg" group-title="Generalistas" tvg-name="Rumbo Minero",Rumbo Minero
 https://live-evg8.tv360.bitel.com.pe/bitel/minero/playlist.m3u8
 
