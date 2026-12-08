@@ -3,6 +3,15 @@
 #EXTINF:-1 tvg-id="Onetoro" tvg-logo="https://i.postimg.cc/X722yRPW/onetoro.png" group-title="Tauromaquia" tvg-name="Onetoro",Onetoro
 https://live-festejos.galgo.tv/out/v1/OneToro/OneToro/OneToro/index-hls.m3u8
 
+#EXTINF:-1 tvg-id="Bicolor+ Premium 3" tvg-logo="https://i.postimg.cc/Gp4R82rN/Bicolor-Premium-3.png" group-title="Deportivos" tvg-name="Bicolor+ Premium 3",Bicolor+ Premium 3
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bicolor+ Premium 4" tvg-logo="https://i.postimg.cc/wBLWG8kj/Bicolor-Premium-4.png" group-title="Deportivos" tvg-name="Bicolor+ Premium 4",Bicolor+ Premium 4
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium4_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bicolor+ Premium 5" tvg-logo="https://i.postimg.cc/3x7F9Swn/Bicolor-Premium-5.png" group-title="Deportivos" tvg-name="Bicolor+ Premium 5",Bicolor+ Premium 5
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium5_abr/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Latina Podcast" tvg-logo="https://i.postimg.cc/J055jRLP/latina.jpg" group-title="Generalistas" tvg-name="Latina Podcast",Latina Podcast
 https://redirector.rudo.video/hls-video/plus226/latina4/latina4.smil/playlist.m3u8
 
