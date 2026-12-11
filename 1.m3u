@@ -514,6 +514,9 @@ https://dlir9brl2ge8j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:-1 tvg-id="Cuentame como Paso" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20240313T073233SQUARE.png" group-title="Drama"" tvg-name="Cuentame como Paso",Cuentame como Paso
 https://ztnr.rtve.es/ztnr/6909843.m3u8
 
+#EXTINF:-1 tvg-id="LA REVUELTA" tvg-logo="https://i.postimg.cc/m2HX5SdM/LA-REVUELTA.jpg" group-title="Comedia"" tvg-name="LA REVUELTA",LA REVUELTA
+https://ztnr.rtve.es/ztnr/16464388.m3u8
+
 #EXTINF:-1 tvg-id="Onetoro" tvg-logo="https://i.postimg.cc/X722yRPW/onetoro.png" group-title="Tauromaquia" tvg-name="Onetoro",Onetoro
 https://live-festejos.galgo.tv/out/v1/OneToro/OneToro/OneToro/index-hls.m3u8
 
