@@ -859,7 +859,7 @@ http://190.93.224.42/TNT-SERIES/index.m3u8
 #EXTINF:-1 tvg-id="TNT NOVELAS" tvg-logo="https://i.postimg.cc/W13gcqtD/TNT-NOVELAS.jpg" group-title="Películas" tvg-name="TNT NOVELAS",TNT NOVELAS
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 
-#EXTINF:-1 tvg-id="FreeTV CLÁSICO" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD230000143_20240214T035648SQUARE.png_20240214035649.png" group-title="Películas" tvg-name="FreeTV CLÁSICO",FreeTV CLÁSICO
+#EXTINF:-1 tvg-id="FreeTV CLÁSICO" tvg-logo="https://i.postimg.cc/tJv5yMMg/Free-TV-Clasico.jpg" group-title="Películas" tvg-name="FreeTV CLÁSICO",FreeTV CLÁSICO
 https://aka-live1050.delivery.roku.com/3b9632ba-c77b-44a5-834b-02b20cbac4dc/t2-origin/out/v1/live.m3u8
 
 #EXTINF:-1 tvg-id="FreeTV TERROR" tvg-logo="https://i.postimg.cc/6pM9KLWB/Free-TV-Terror.jpg" group-title="Películas" tvg-name="FreeTV TERROR",FreeTV TERROR
@@ -867,6 +867,9 @@ https://aka-live1050.delivery.roku.com/e28d790c-626d-4828-a28b-fc9cbe81e4f4/t2-o
 
 #EXTINF:-1 tvg-id="FreeTV ACCIÓN" tvg-logo="https://i.postimg.cc/KzXChRMm/Free-TV-Accion.jpg" group-title="Películas" tvg-name="FreeTV ACCIÓN",FreeTV ACCIÓN
 https://aka-live1050.delivery.roku.com/e599acda-0353-46f4-94f1-fe649c923b73/t2-origin/out/v1/live.m3u8
+
+#EXTINF:-1 tvg-id="FreeTV ASIA" tvg-logo="https://i.postimg.cc/g2Cgn1ky/Free-TV-Asia.jpg" group-title="Películas" tvg-name="FreeTV ASIA",FreeTV ASIA
+https://aka-live1050.delivery.roku.com/fd19d3e7-98cf-4ca5-a443-0bf3fd3089e0/t2-origin/out/v1/live.m3u8
 
 #EXTINF:-1 tvg-id="MovieSphere" tvg-logo="https://i.postimg.cc/fy9hXSm1/Movie-Sphere.jpg" group-title="Películas" tvg-name="MovieSphere",MovieSphere
 https://moviesphereuk-samsunguk.amagi.tv/480p-vtt/index.m3u8
