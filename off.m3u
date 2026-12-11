@@ -18,6 +18,9 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium5_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Latina Podcast" tvg-logo="https://i.postimg.cc/J055jRLP/latina.jpg" group-title="Generalistas" tvg-name="Latina Podcast",Latina Podcast
 https://redirector.rudo.video/hls-video/plus226/latina4/latina4.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="+TV" tvg-logo="https://i.postimg.cc/rpsm5T1c/TV.jpg" group-title="Generalistas" tvg-name="+TV",+TV
+https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
+
 #EXTINF:-1 tvg-id="OK TeVe" tvg-logo="https://i.postimg.cc/WpQ58dfd/okteve.jpg" group-title="Generalistas" tvg-name="OK TeVe",OK TeVe
 https://live.obslivestream.com/oktv/video.m3u8?token=Bk-DXAXulO1OV0
 
