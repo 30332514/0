@@ -413,7 +413,7 @@ http://181.78.211.244:8005/play/a09n
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 
 #EXTINF:-1 tvg-id="NOVELISIMA" tvg-logo="https://i.postimg.cc/28r3nyrn/NOVELISIMA.png" group-title="Novelas" tvg-name="NOVELISIMA",NOVELISIMA
-http://138.59.177.78:9999/play/a0gg/index.m3u8
+https://aka-live1050.delivery.roku.com/94df1ad9-2bcc-40d5-be45-9456632c408e/t2-origin/out/v1/live.m3u8
 
 #EXTINF:-1 tvg-id="AZ CLIP" tvg-logo="https://www.vhv.rs/dpng/d/607-6075841_tv-azteca-clic-logo-tv-azteca-png-transparent.png" group-title="Generalistas" tvg-name="AZ CLIP",AZ CLIP
 https://azt-cl.otteravision.com/azt/cl/cl_1080p.m3u8
