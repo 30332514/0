@@ -394,6 +394,9 @@ http://190.93.224.42/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-id="Telemundo Puerto Rico" tvg-logo="https://i.postimg.cc/htpS68JK/Telemundo-Puerto-Rico.png" group-title="Generalistas"" tvg-name="Telemundo Puerto Rico",Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 
+#EXTINF:-1 tvg-id="Canal ViX" tvg-logo="https://i.postimg.cc/c4G2bgNQ/Vi-X.jpg" group-title="Generalistas"" tvg-name="Canal ViX",Canal ViX
+https://aka-live1050.delivery.roku.com/c811b72a-67be-483a-a5ef-a8de42d496ec/t2-origin/out/v1/live.m3u8
+
 #EXTINF:-1 tvg-id="Pasiones" tvg-logo="https://i.postimg.cc/rszjG1SM/pasiones.png" group-title="Novelas" tvg-name="Pasiones",Pasiones
 http://190.93.224.42/PASIONES/index.m3u8
 
