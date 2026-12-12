@@ -631,9 +631,6 @@ https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/boing
 #EXTINF:-1 tvg-id="Nortevision" tvg-logo="https://diretele.com/wp-content/uploads/2020/09/NORTEvision-100x70.png" group-title="Generalistas" tvg-name="Nortevision",Nortevision
 http://amaru.dyndns.org:8870/0.m3u8
 
-#EXTINF:-1 tvg-id="Teleganés" tvg-logo="https://i.postimg.cc/gJkS2X2F/teleganes.jpg" group-title="Generalistas" tvg-name="Teleganés",Teleganés
-https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/fragments/live-2000/index.m3u8
-
 #EXTINF:-1 tvg-id="C33 Madrid" tvg-logo="https://graph.facebook.com/Canal33Madrid/picture?width=200&height=200" group-title="Generalistas" tvg-name="C33 Madrid",C33 Madrid
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 
