@@ -800,49 +800,49 @@ https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 https://cdnbarinas.tvzamora.com/depelicula/index.m3u8
 
 #EXTINF:-1 tvg-id="food network" tvg-logo="https://i.postimg.cc/7LNMQxdX/food-network.jpg" group-title="Películas" tvg-name="food network",food network
-http://168.196.127.137:6001/play/a09v/index.m3u8
+https://cdnbarinas.tvzamora.com/food_network/index.m3u8
 
 #EXTINF:-1 tvg-id="STAR CHANNEL" tvg-logo="https://i.postimg.cc/TYsGHs0r/STAR-CHANNEL.jpg" group-title="Películas" tvg-name="STAR CHANNEL",STAR CHANNEL
-http://45.171.64.30:6060/play/a03a/index.m3u8
+https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 
 #EXTINF:-1 tvg-id="FX" tvg-logo="https://i.postimg.cc/fLY4PqYM/FX.png" group-title="Películas" tvg-name="FX",FX
-http://190.93.224.42/FX/index.m3u8
+https://cdnbarinas.tvzamora.com/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="A&E" tvg-logo="https://i.postimg.cc/FRhqVQ9X/A-E.png" group-title="Películas" tvg-name="A&E",A&E
-http://45.171.64.30:6060/play/a02g/index.m3u8
+https://cdnbarinas.tvzamora.com/aye/index.m3u8
 
 #EXTINF:-1 tvg-id="AMC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/AMC_logo_2016.svg/1280px-AMC_logo_2016.svg.png" group-title="Películas" tvg-name="AMC",AMC
-http://45.171.64.30:6060/play/a02h/index.m3u8
+https://cdnbarinas.tvzamora.com/amc/index.m3u8
 
 #EXTINF:-1 tvg-id="AXN" tvg-logo="https://i.postimg.cc/vTQDxy6V/AXN.png" group-title="Películas" tvg-name="AXN",AXN
-http://190.93.224.42/AXN/index.m3u8
+https://cdnbarinas.tvzamora.com/axn/index.m3u8
 
 #EXTINF:-1 tvg-id="CINECANAL" tvg-logo="https://i.postimg.cc/mDgdTMkK/CINECANAL.jpg" group-title="Películas" tvg-name="CINECANAL",CINECANAL
-http://45.171.64.30:6060/play/a03d/index.m3u8
+https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
 
 #EXTINF:-1 tvg-id="CINEMAX" tvg-logo="https://i.postimg.cc/HnLhSqL0/CINEMAX.jpg" group-title="Películas" tvg-name="CINEMAX",CINEMAX
-http://45.171.64.30:6060/play/a04a/index.m3u8
+https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1200px-TCM_Latam_logo.svg.png" group-title="Películas" tvg-name="TCM",TCM
-http://45.171.64.30:6060/play/a014/index.m3u8
+https://cdnbarinas.tvzamora.com/tcm/index.m3u8
 
 #EXTINF:-1 tvg-id="DHE" tvg-logo="http://x.playerlatino.live/dhe.png" group-title="Películas" tvg-name="DHE",DHE
 http://45.171.64.30:6060/play/a02m/index.m3u8
 
 #EXTINF:-1 tvg-id="E! Entertairment" tvg-logo="https://i.postimg.cc/cLJ5dy7V/E-Entertairment.jpg" group-title="Películas" tvg-name="E! Entertairment",E! Entertairment
-http://45.171.64.30:6060/play/a02e/index.m3u8
+https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
 
 #EXTINF:-1 tvg-id="GOLDEN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/320px-Canal_Golden_logo.svg.png" group-title="Películas" tvg-name="GOLDEN",GOLDEN
-http://190.93.224.42/GOLDEN/index.m3u8
+https://cdnbarinas.tvzamora.com/golden/index.m3u8
 
 #EXTINF:-1 tvg-id="Warner Channel" tvg-logo="http://x.playerlatino.live/warnerchannel.png" group-title="Películas" tvg-name="Warner Channel",Warner Channel
-http://45.171.64.30:6060/play/a03b/index.m3u8
+https://cdnbarinas.tvzamora.com/warner/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO" tvg-logo="https://i.postimg.cc/8CvHq3tg/HBO.jpg" group-title="Películas" tvg-name="HBO",HBO
-http://45.171.64.30:6060/play/a00h/index.m3u8
+https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO FAMILY" tvg-logo="https://i.postimg.cc/xT1bLS0L/HBO-FAMILY.png" group-title="Películas" tvg-name="HBO FAMILY",HBO FAMILY
-http://45.171.64.30:6060/play/a00k/index.m3u8
+https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
 
 #EXTINF:-1 tvg-id="STUDIO UNIVERSAL" tvg-logo="https://i.postimg.cc/jd8BwQXw/STUDIO-UNIVERSAL.jpg" group-title="Películas" tvg-name="STUDIO UNIVERSAL",STUDIO UNIVERSAL
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
@@ -860,7 +860,7 @@ http://190.93.224.42/SONY-CHANNEL/index.m3u8
 http://45.171.64.30:6060/play/a02l/index.m3u8
 
 #EXTINF:-1 tvg-id="SPACE" tvg-logo="https://i.postimg.cc/0NNS5f6t/SPACE.jpg" group-title="Películas" tvg-name="SPACE",SPACE
-http://45.171.64.30:6060/play/a04n/index.m3u8
+https://cdnbarinas.tvzamora.com/space/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT" tvg-logo="https://i.postimg.cc/pLPSvP3Y/TNT.jpg" group-title="Películas" tvg-name="TNT",TNT
 http://190.93.224.42/TNT/index.m3u8
