@@ -874,6 +874,9 @@ https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
 #EXTINF:-1 tvg-id="HBO POP" tvg-logo="https://i.postimg.cc/W1Pq8bnj/HBO-POP.png" group-title="Películas" tvg-name="HBO POP",HBO POP
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 
+#EXTINF:-1 tvg-id="HBO MUNDI" tvg-logo="https://i.postimg.cc/ncjfXVL4/HBO-MUNDI.jpg" group-title="Películas" tvg-name="HBO MUNDI",HBO MUNDI
+https://cdnbarinas.tvzamora.com/hbomundi/index.m3u8
+
 #EXTINF:-1 tvg-id="STUDIO UNIVERSAL" tvg-logo="https://i.postimg.cc/jd8BwQXw/STUDIO-UNIVERSAL.jpg" group-title="Películas" tvg-name="STUDIO UNIVERSAL",STUDIO UNIVERSAL
 https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
 
