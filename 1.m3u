@@ -167,7 +167,7 @@ https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 https://ott1.hdlatam.tv/live_abr/webtvVisionSur/live/Ia6tBZUR_4yptRX0C/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV WANKA" tvg-logo="https://i.postimg.cc/s2B6RGS9/TV-WANKA.jpg" group-title="Generalistas" tvg-name="TV WANKA",TV WANKA
-https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8
+https://play.agenciastreaming.com:8081/tvwanka/video.m3u8
 
 #EXTINF:-1 tvg-id="SUPER CANAL" tvg-logo="https://i.postimg.cc/QCHNsb8x/SUPER-CANAL.jpg" group-title="Generalistas" tvg-name="SUPER CANAL",SUPER CANAL
 https://live.obslivestream.com/supercanal/index.m3u8
