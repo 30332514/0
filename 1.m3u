@@ -877,6 +877,19 @@ https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-id="SONY MOVIES" tvg-logo="https://i.postimg.cc/BbFV5X9K/SONY-MOVIES.png" group-title="Películas" tvg-name="SONY MOVIES",SONY MOVIES
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 
+#EXTINF:-1 tvg-id="Sony One Cinema" tvg-logo="https://i.postimg.cc/zvKPSJC8/Sony-One-Cinema.webp" group-title="Películas" tvg-name="Sony One Cinema",Sony One Cinema
+https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/7eb4f072-9453-41ba-944e-3dc5b985d5ff/1.m3u8
+
+#EXTINF:-1 tvg-id="Sony One Éxitos" tvg-logo="https://i.postimg.cc/CKR7shYy/Sony-One-Exitos.webp" group-title="Películas" tvg-name="Sony One Éxitos",Sony One Éxitos
+https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/251cc123-2b32-4a0e-8e3b-e7b55cbb5884/1.m3u8
+
+#EXTINF:-1 tvg-id="Sony One Hits Acción" tvg-logo="https://i.postimg.cc/Qxjqnks7/Sony-One-Hits-Accion.webp" group-title="Películas" tvg-name="Sony One Hits Acción",Sony One Hits Acción
+https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/0a641c53-71d8-4256-b8e2-8a59dc714c36/1.m3u8
+
+#EXTINF:-1 tvg-id="Sony One Hits Comedia" tvg-logo="https://i.postimg.cc/2j7Qvbvx/Sony-One-Hits-Comedia.webp" group-title="Películas" tvg-name="Sony One Hits Comedia",Sony One Hits Comedia
+https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/5a003bca-9532-41a0-89e9-b07e3f88cc47/1.m3u8
+
+
 #EXTINF:-1 tvg-id="SPACE" tvg-logo="https://i.postimg.cc/0NNS5f6t/SPACE.jpg" group-title="Películas" tvg-name="SPACE",SPACE
 https://cdnbarinas.tvzamora.com/space/index.m3u8
 
