@@ -21,6 +21,9 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium4_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Bicolor+ Premium 5" tvg-logo="https://i.postimg.cc/3x7F9Swn/Bicolor-Premium-5.png" group-title="Deportivos" tvg-name="Bicolor+ Premium 5",Bicolor+ Premium 5
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium5_abr/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Santa Rosa Radio/TV" tvg-logo="https://i.postimg.cc/6qq1Mrx5/Santa-Rosa-Radio-TV.jpg" group-title="Generalistas" tvg-name="Santa Rosa Radio/TV",Santa Rosa Radio/TV
+https://live-evg7.tv360.bitel.com.pe/bitel/santarosaSRT/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Latina Podcast" tvg-logo="https://i.postimg.cc/J055jRLP/latina.jpg" group-title="Generalistas" tvg-name="Latina Podcast",Latina Podcast
 https://redirector.rudo.video/hls-video/plus226/latina4/latina4.smil/playlist.m3u8
 
