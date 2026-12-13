@@ -145,9 +145,6 @@ https://stream.usmptvmedia.net.pe/hls/web_hls/index.m3u8
 #EXTINF:-1 tvg-id="CAYETANO PLUS" tvg-logo="http://imgfz.com/i/bnEvL7P.jpeg" group-title="Generalistas" tvg-name="CAYETANO PLUS",CAYETANO PLUS
 https://stream.cayetano.plus:3701/multi_web/play_1080.m3u8
 
-#EXTINF:-1 tvg-id="Santa Rosa Radio/TV" tvg-logo="https://i.postimg.cc/6qq1Mrx5/Santa-Rosa-Radio-TV.jpg" group-title="Generalistas" tvg-name="Santa Rosa Radio/TV",Santa Rosa Radio/TV
-https://live-evg7.tv360.bitel.com.pe/bitel/santarosaSRT/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Unitel Perú" tvg-logo="https://i.postimg.cc/P5ChC09D/Unitel-Peru.jpg" group-title="Generalistas" tvg-name="Unitel Perú",Unitel Perú
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 
