@@ -87,7 +87,7 @@ https://live.obslivestream.com/oktv/video.m3u8
 #EXTINF:-1 tvg-id="BhTv" tvg-logo="https://i.postimg.cc/4y33y2Fx/BhTv.jpg" group-title="Generalistas" tvg-name="BhTv",BhTv
 https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CA1" tvg-logo="https://i.postimg.cc/pTQMZ84M/Antena-Uno-TV.jpg" group-title="Generalistas" tvg-name="CA1",CA1
+#EXTINF:-1 tvg-id="CA1" tvg-logo="https://i.postimg.cc/kGrfWbBq/CA1.png" group-title="Generalistas" tvg-name="CA1",CA1
 https://play.agenciastreaming.com:8081/antena1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Fuego TV" tvg-logo="https://i.postimg.cc/xdHL6QFh/Fuego-TV.jpg" group-title="Generalistas" tvg-name="Fuego TV",Fuego TV
