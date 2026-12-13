@@ -280,44 +280,14 @@ https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8
 #EXTINF:-1 tvg-id="URBANO TV" tvg-logo="https://i.postimg.cc/MZM5dZRj/URBANOTV.png" group-title="Musicales" tvg-name="URBANO TV",URBANO TV
 https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VEVO Noël" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200010G2_20240910T003238SQUARE.png" group-title="Musicales" tvg-name="VEVO Noël",VEVO Noël
-https://d3jwihfexf8z4c.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wmkucx4vo8fw7/VevoNoel_FR.m3u8
-
-#EXTINF:-1 tvg-id="VEVO '70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200010G2_20240910T003238SQUARE.png" group-title="Musicales" tvg-name="VEVO '70s",VEVO '70s
-https://d1arw6t6ng0tkh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gzz93d0b20vf1/Vevo_70s.m3u8
-
-#EXTINF:-1 tvg-id="VEVO '80s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200011IS_20240910T003241SQUARE.png" group-title="Musicales" tvg-name="VEVO '80s",VEVO '80s
-https://dmex978i3k0ic.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a64nni2c3yk8d/Vevo_80s.m3u8
-
-#EXTINF:-1 tvg-id="VEVO '90s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000133M_20241112T001820SQUARE.png" group-title="Musicales" tvg-name="VEVO '90s",VEVO '90s
-https://aka-live1050.delivery.roku.com/937c45fe-d273-4186-82c2-7e987ef5ce02/t2-origin/out/v1/live.m3u8
-
-#EXTINF:-1 tvg-id="VEVO 2k" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400015F5_20241112T001845SQUARE.png" group-title="Musicales" tvg-name="VEVO 2k",VEVO 2k
-https://aka-live1050.delivery.roku.com/91a7a549-6c7a-43cd-a80c-00445443ccbd/t2-origin/out/v1/live.m3u8
-
-#EXTINF:-1 tvg-id="VEVO Christmas" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB35000017V_20241106T143058SQUARE.png" group-title="Musicales" tvg-name="VEVO Christmas",VEVO Christmas
-https://d2iwbme1fhlm5y.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dhh5tap5387o2/VevoChristmas_GB.m3u8
-
-#EXTINF:-1 tvg-id="VEVO Country" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600001RQ_20241112T001851SQUARE.png" group-title="Musicales" tvg-name="VEVO Country",VEVO Country
-https://aka-live1050.delivery.roku.com/c852fbec-cd06-4040-904b-9a9481647a94/t2-origin/out/v1/live.m3u8
-
-#EXTINF:-1 tvg-id="VEVO Holiday" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200008GL_20241112T000837SQUARE.png" group-title="Musicales" tvg-name="VEVO Holiday",VEVO Holiday
-https://d1ze674i4apj8g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dnsrl2co4rjn8/Vevo_Features.m3u8
+#EXTINF:-1 tvg-id="VEVO '90s & '00s" tvg-logo="" group-title="Musicales" tvg-name="VEVO '90s & '00s",VEVO '90s & '00s
+https://d1cj21il6keqa2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1jatv2dap12i7/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VEVO Latino" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100002LV_20241022T051144SQUARE.png" group-title="Musicales" tvg-name="VEVO Latino",VEVO Latino
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VEVO Natale" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3500001Q6_20241112T093258SQUARE.png" group-title="Musicales" tvg-name="VEVO Natale",VEVO Natale
-https://d17i541u4we1zc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mr3fqqow0rlqv/VevoNatale_IT.m3u8
-
-#EXTINF:-1 tvg-id="VEVO Navidad" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3500001Q6_20241112T093258SQUARE.png" group-title="Musicales" tvg-name="VEVO Navidad",VEVO Navidad
-https://d3gvsgk1wzcus5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n2dbsm9s7w96/VevoNavidad_ES.m3u8
-
 #EXTINF:-1 tvg-id="VEVO Pop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100001IU_20241022T051146SQUARE.png" group-title="Musicales" tvg-name="VEVO Pop",VEVO Pop
 https://d3e0llp20n59j5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fs5u02h1uaofy/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VEVO Retro Rock" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000145P_20241112T001904SQUARE.png" group-title="Musicales" tvg-name="VEVO Retro Rock",VEVO Retro Rock
-https://d2hdqrshyzxswl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-neu8sqvbxozkb/Vevo_Retro_Rock.m3u8
 
 #EXTINF:-1 tvg-id="STINGRAY KARAOKE" tvg-logo="https://i.postimg.cc/0Q5bfRws/STINGRAY-KARAOKE.jpg" group-title="Musicales" tvg-name="STINGRAY KARAOKE",STINGRAY KARAOKE
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
