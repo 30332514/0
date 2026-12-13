@@ -280,6 +280,9 @@ https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8
 #EXTINF:-1 tvg-id="URBANO TV" tvg-logo="https://i.postimg.cc/MZM5dZRj/URBANOTV.png" group-title="Musicales" tvg-name="URBANO TV",URBANO TV
 https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
 
+#EXTINF:-1 tvg-id="VEVO '70s & '80s" tvg-logo="" group-title="Musicales" tvg-name="VEVO '70s & '80s",VEVO '70s & '80s
+https://d38e11bvtr8xdq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jlzlygsoesvmj/Vevo70sand80s_GB.m3u8
+
 #EXTINF:-1 tvg-id="VEVO '90s & '00s" tvg-logo="" group-title="Musicales" tvg-name="VEVO '90s & '00s",VEVO '90s & '00s
 https://d1cj21il6keqa2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1jatv2dap12i7/playlist.m3u8
 
