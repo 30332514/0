@@ -889,6 +889,11 @@ https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="Sony One Hits Comedia" tvg-logo="https://i.postimg.cc/2j7Qvbvx/Sony-One-Hits-Comedia.webp" group-title="Películas" tvg-name="Sony One Hits Comedia",Sony One Hits Comedia
 https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/5a003bca-9532-41a0-89e9-b07e3f88cc47/1.m3u8
 
+#EXTINF:-1 tvg-id="Sony One Novelas" tvg-logo="https://i.postimg.cc/rFzDmK9w/Sony-One-Novelas.webp" group-title="Películas" tvg-name="Sony One Novelas",Sony One Novelas
+https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/bb3354e5-903d-4028-8748-fe7bb804dfff/1.m3u8
+
+#EXTINF:-1 tvg-id="Sony One Series Comedia" tvg-logo="https://i.postimg.cc/85P100y2/Sony-One-Series-Comedia.webp" group-title="Películas" tvg-name="Sony One Series Comedia",Sony One Series Comedia
+https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/d9e70aa3-9bd6-4ea2-bc9d-1e842fc384e7/1.m3u8
 
 #EXTINF:-1 tvg-id="SPACE" tvg-logo="https://i.postimg.cc/0NNS5f6t/SPACE.jpg" group-title="Películas" tvg-name="SPACE",SPACE
 https://cdnbarinas.tvzamora.com/space/index.m3u8
