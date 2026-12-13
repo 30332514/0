@@ -88,7 +88,10 @@ https://live.obslivestream.com/oktv/video.m3u8
 https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CA1" tvg-logo="https://i.postimg.cc/kGrfWbBq/CA1.png" group-title="Generalistas" tvg-name="CA1",CA1
-https://play.agenciastreaming.com:8081/antena1/playlist.m3u8
+https://srt.grupolimalive.com:8081/canal1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ACTIVA TV" tvg-logo="https://i.postimg.cc/PJWsDhfq/ACTIVA-TV.png" group-title="Generalistas" tvg-name="ACTIVA TV",ACTIVA TV
+https://tv.canala1.com:8081/nuevolink/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Fuego TV" tvg-logo="https://i.postimg.cc/xdHL6QFh/Fuego-TV.jpg" group-title="Generalistas" tvg-name="Fuego TV",Fuego TV
 https://ia.cpustream.com/fuegotv/playlist.m3u8
@@ -109,7 +112,7 @@ https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
 https://5790d294af2dc.streamlock.net/8062/8062/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Oasis RTV" tvg-logo="https://i.postimg.cc/fyxRpYkk/Oasis-RTV.jpg" group-title="Generalistas" tvg-name="Oasis RTV",Oasis RTV
-https://srt.grupolimalive.com:8081/oasistv/tracks-v1a1/playlist.m3u8
+https://srt.grupolimalive.com:8081/oasistv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV Norte" tvg-logo="https://i.postimg.cc/Jzy54q6L/TV-Norte.png" group-title="Generalistas" tvg-name="TV Norte",TV Norte
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
