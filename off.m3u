@@ -933,197 +933,14 @@ https://ott1.hdlatam.tv/live/mwG4m4rr4chann3lmu/playlist.m3u8
 #EXTINF:-1 tvg-id="RPP TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/RPP_TV_-_2017_logo.png" group-title="Generalistas" tvg-name="RPP TV",RPP TV
 http://cincotv.org:25461/Fermand693/Toapa475/186830
 
-#EXTINF:-1 tvg-id="Canal B" tvg-logo="https://i.postimg.cc/SR6gskRG/CanalB.jpg" group-title="Generalistas" tvg-name="Canal B",Canal B
-http://bantel.iptvperu.tv:1935/Server_OTT/CanalB/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Memorias TV" tvg-logo="https://i.postimg.cc/3Nwc3cfV/Memoriastv.jpg" group-title="Musicales" tvg-name="Memorias TV",Memorias TV
-https://stmv6.voxtvhd.com.br/memoriastv/memoriastv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Memorias classic" tvg-logo="https://i.postimg.cc/zv30sRV1/Memoriasclassic.jpg" group-title="Musicales" tvg-name="Memorias classic",Memorias classic
-https://stmv6.voxtvhd.com.br/memoriasclassic/memoriasclassic/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Memorias film" tvg-logo="https://i.postimg.cc/J0y56V2r/Memoriasfilm.jpg" group-title="Musicales" tvg-name="Memorias film",Memorias film
-https://stmv3.voxtvhd.com.br/memoriasfilm/memoriasfilm/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/2560px-ESPN_5_logo.svg.png" group-title="Deportivos" tvg-name="ESPN 5",ESPN 5
-http://bantel.iptvperu.tv:1935/transcoderip/ESPN5_t2.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN 6" tvg-logo="https://fiber.nl/wp-content/uploads/tvicon-ESPN-6-International.png" group-title="Deportivos" tvg-name="ESPN 6",ESPN 6
-http://bantel.iptvperu.tv:1935/transcoderip/ESPN6_t2.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/2560px-ESPN_7_logo.svg.png" group-title="Deportivos" tvg-name="ESPN 7",ESPN 7
-http://bantel.iptvperu.tv:1935/transcoderip/ESPN7_t2.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Dos Kids" tvg-logo="https://pbs.twimg.com/media/FnqhNDZWQAg6Q-H?format=png&name=240x240" group-title="Infantiles" tvg-name="Dos Kids",Dos Kids
-http://190.110.109.104:52321/play/a00w/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal Infantil" tvg-logo="https://i.postimg.cc/y8nQGXww/canal-Infantil.png" group-title="Infantiles" tvg-name="Canal Infantil",Canal Infantil
-http://191.97.60.193:10000/play/a02y/index.m3u8
-
-#EXTINF:-1 tvg-id="TITAN" tvg-logo="https://i.postimg.cc/qRmG03LM/TITAN.jpg" group-title="Deportivos" tvg-name="TITAN",TITAN
-http://191.97.60.193:10000/play/a04d/index.m3u8
-
-#EXTINF:-1 tvg-id="BASKET TV" tvg-logo="https://i.postimg.cc/pLy6brHh/BASKET-TV.jpg" group-title="Deportivos" tvg-name="BASKET TV",BASKET TV
-http://191.97.60.193:10000/play/a02v/index.m3u8
-
-#EXTINF:-1 tvg-id="Locomotion TV" tvg-logo="https://i.imgur.com/1CftDPB.png" group-title="Infantiles" tvg-name="Locomotion TV",Locomotion TV
-http://8.242.175.221:8000/play/a048/index.m3u8
-
-#EXTINF:-1 tvg-id="Mimusica HITS" tvg-logo="https://i.postimg.cc/vTg67cn7/MIMUSICA-HITS.jpg" group-title="Musicales" tvg-name="Mimusica HITS",Mimusica HITS
-http://191.97.60.193:10000/play/a032/index.m3u8
-
-#EXTINF:-1 tvg-id="Mimusica K-POP" tvg-logo="https://i.postimg.cc/jqmfx4VM/MIMUSICA-K-POP.jpg" group-title="Musicales" tvg-name="Mimusica K-POP",Mimusica K-POP
-http://191.97.60.193:10000/play/a031/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal J" tvg-logo="https://i.postimg.cc/j2hy8rJn/Canal-J.jpg" group-title="Generalistas" tvg-name="Canal J",Canal J
-http://191.97.60.193:10000/play/a04w/index.m3u8
-
-#EXTINF:-1 tvg-id="CTV Perú" tvg-logo="https://i.postimg.cc/HWS78G7K/CTV-Per.jpg" group-title="Generalistas" tvg-name="CTV Perú",CTV Perú
-https://live-evg4.tv360.bitel.com.pe/bitel/ctv/playlist.m3u8?manifestfilter=video_bitrate:1-4194304&uid=74530
-
-#EXTINF:-1 tvg-id="CANAL N" tvg-logo="https://i.postimg.cc/L63qnBQF/canalN.jpg" group-title="Generalistas" tvg-name="CANAL N",CANAL N
-http://190.116.90.43:8000/play/a004
-
-#EXTINF:-1 tvg-id="RPP TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/RPP_TV_-_2017_logo.png" group-title="Generalistas" tvg-name="RPP TV",RPP TV
-http://190.116.90.43:8000/play/a00a
-
-#EXTINF:-1 tvg-id="SazonTV" tvg-logo="https://i.postimg.cc/C1S8zNbm/SazonTV.jpg" group-title="Generalistas" tvg-name="SazonTV",SazonTV
-http://38.56.220.254:8000/play/a06x/index.m3u8
-
-#EXTINF:-1 tvg-id="VeneTv" tvg-logo="https://i.postimg.cc/FsNh86NP/VeneTV.jpg" group-title="Generalistas" tvg-name="VeneTv",VeneTv
-http://38.56.220.254:8000/play/a04x/index.m3u8
-
-#EXTINF:-1 tvg-id="Ve PLUS" tvg-logo="https://i.postimg.cc/SQcjF0bk/Ve-PLUS.jpg" group-title="Generalistas" tvg-name="Ve PLUS",Ve PLUS
-http://38.56.220.254:8000/play/a05x/index.m3u8
-
 #EXTINF:-1 tvg-id="Argentinísima Satelital" tvg-logo="https://i.imgur.com/bs4truU.png" group-title="Generalistas" tvg-name="Argentinísima Satelital",Argentinísima Satelital
 https://stream1.sersat.com/hls/argentinisima.m3u8
-
-#EXTINF:-1 tvg-id="CINE MEXICANO" tvg-logo="https://www.americatvc.com/administrador/subgrupo/3.png" group-title="Películas" tvg-name="CINE MEXICANO",CINE MEXICANO
-http://177.234.230.226:8010/play/a00e/index.m3u8
-
-#EXTINF:-1 tvg-id="Locomotion TV" tvg-logo="https://i.imgur.com/1CftDPB.png" group-title="Infantiles" tvg-name="Locomotion TV",Locomotion TV
-http://85.239.54.197:81/live/loco_hi/index.m3u8
-
-#EXTINF:-1 tvg-id="ATLAS" tvg-logo="https://i.postimg.cc/qvx7t2MY/ATLAS.jpg" group-title="Generalistas" tvg-name="ATLAS",ATLAS
-http://191.97.60.193:10000/play/a02o/index.m3u8
-
-#EXTINF:-1 tvg-id="animotion" tvg-logo="https://i.postimg.cc/HkwXdh4k/animotion.jpg" group-title="Infantiles" tvg-name="animotion",animotion
-http://191.97.60.193:10000/play/a02n/index.m3u8
-
-#EXTINF:-1 tvg-id="FMH KIDS" tvg-logo="https://i.postimg.cc/mrbJV7pm/FMH-Kids.jpg" group-title="Infantiles" tvg-name="FMH KIDS",FMH KIDS
-http://191.97.60.193:10000/play/a02q/index.m3u8
-
-#EXTINF:-1 tvg-id="FMH MOVIES" tvg-logo="https://i.postimg.cc/X7P9sW2m/FMH-Movies.jpg" group-title="Películas" tvg-name="FMH MOVIES",FMH MOVIES
-http://191.97.60.193:10000/play/a02a/index.m3u8
-
-#EXTINF:-1 tvg-id="FMH FAMILY" tvg-logo="https://i.postimg.cc/76qz5Z6G/FMH-Family.jpg" group-title="Películas" tvg-name="FMH FAMILY",FMH FAMILY
-http://191.97.60.193:10000/play/a02p/index.m3u8
-
-#EXTINF:-1 tvg-id="AnimeStation" tvg-logo="https://i.paste.pics/ec7eaf6d3c0e46696ab854a63a6fece8.png" group-title="Infantiles" tvg-name="AnimeStation",AnimeStation
-https://tgn.bozztv.com/ssh101/ssh101/livestreamingtv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="USIL TV" tvg-logo="https://i.postimg.cc/02D7MYvZ/usiltv.jpg" group-title="Generalistas" tvg-name="USIL TV",USIL TV
-https://per01-lim01.servidor.stream/usiltv/index.m3u8
-
-#EXTINF:-1 tvg-id="RPP TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/RPP_TV_-_2017_logo.png" group-title="Generalistas" tvg-name="RPP TV",RPP TV
-http://38.43.140.97:8000/play/a03g/index.m3u8
-
-#EXTINF:-1 tvg-id="Trace Sportstars" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300035DP_20220323T081930SQUARE.png_20220323081932.png" group-title="Deportivos" tvg-name="Trace Sportstars",Trace Sportstars
-https://i.mjh.nz/SamsungTVPlus/ESBA3300035DP.m3u8
-
-#EXTINF:-1 tvg-id="MMN SPORT" tvg-logo="https://i.postimg.cc/tTC0vwpm/MMN-Quran-TV.jpg" group-title="Deportivos" tvg-name="MMN SPORT",MMN SPORT
-http://mmn.mypsx.net:1935/live/mmnhdsport/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="Canal Sur" tvg-logo="https://i.ibb.co/dLRFMTF/logo-Canal-Sur.png" group-title="Generalistas" tvg-name="Canal Sur",Canal Sur
-http://185.233.16.110:80/play/vi428027/hdFucGwknR/680011.ts
 
 #EXTINF:-1 tvg-id="RTV Mogán" tvg-logo="https://i.postimg.cc/mZ6Hqzxz/RTV-Mog-n.jpg" group-title="Generalistas" tvg-name="RTV Mogán",RTV Mogán
 https://cloudvideo.servers10.com:8081/8028/index.m3u8
 
-#EXTINF:-1 tvg-id="HBO MUNDI" tvg-logo="https://i.postimg.cc/ncjfXVL4/HBO-MUNDI.jpg" group-title="Películas" tvg-name="HBO MUNDI",HBO MUNDI
-http://45.71.252.67:8000/play/a0l7/index.m3u8
-
-#EXTINF:-1 tvg-id="UNIMÁS" tvg-logo="https://i.postimg.cc/63xLS4TL/UNIM-S.jpg" group-title="Películas" tvg-name="UNIMÁS",UNIMÁS
-http://72.76.116.158:8000/play/a08b/index.m3u8
-
 #EXTINF:-1 tvg-id="Recuerdos Retro Radio TV" tvg-logo="https://i.postimg.cc/q7pCrsgN/708090.png" group-title="Musicales" tvg-name="Recuerdos Retro Radio TV",Recuerdos Retro Radio TV
 https://panel.tvstream.cl:1936/8034/8034/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vallenato Internacional" tvg-logo="https://i.imgur.com/rVKroNW.png" group-title="Musicales" tvg-name="Vallenato Internacional",Vallenato Internacional
-https://59a564764e2b6.streamlock.net/vallenato/Vallenato2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Ibiza Global Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b08a19ebf43dc88aa62a5acb380fa90f.webp" group-title="Musicales" tvg-name="Ibiza Global Tv ",Ibiza Global Tv 
-https://ibgrtv.streaming-pro.com/hls/ibgrlive.m3u8
-
-#EXTINF:-1 tvg-id="Classic +" tvg-logo="https://pbs.twimg.com/media/FvYjfCkWIAIvMGW?format=png&name=240x240" group-title="Películas" tvg-name="Classic +",Classic +
-http://bantel.iptvperu.tv:1935/bantel/classic.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Movistar Plus" tvg-logo="https://i.postimg.cc/kGK1dPVr/Movistar-Plus.png" group-title="Generalistas" tvg-name="Movistar Plus",Movistar Plus
-http://185.233.16.110:80/play/vi428027/hdFucGwknR/793066.ts
-
-#EXTINF:-1 tvg-id="WILD" tvg-logo="https://i.postimg.cc/ZY2LwRvX/national-geographic-wild.png" group-title="Generalistas" tvg-name="WILD",WILD
-http://livex.pop-app.live/s4n/poplive/ch508/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Nat Geo WILD" tvg-logo="https://i.postimg.cc/Y2mLJtPt/Nat-Geo-WILD.jpg" group-title="Documentales" tvg-name="Nat Geo WILD",Nat Geo WILD
-http://45.5.117.182:8000/play/a0jr/index.m3u8
-
-#EXTINF:-1 tvg-id="CANAL N" tvg-logo="https://i.postimg.cc/L63qnBQF/canalN.jpg" group-title="Generalistas" tvg-name="CANAL N",CANAL N
-http://185.233.16.110:80/play/vi428027/hdFucGwknR/779968.ts
-
-#EXTINF:-1 tvg-id="Memorias series" tvg-logo="https://i.postimg.cc/8kmM7LYg/Memorias-Series.jpg" group-title="Musicales" tvg-name="Memorias series",Memorias series
-https://stmv6.voxtvhd.com.br/memoriasseries/memoriasseries/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Univision" tvg-logo="https://i.postimg.cc/DyWHbcqM/Univision.jpg" group-title="Generalistas"" tvg-name="Univision",Univision
-http://138.59.177.34:8000/play/a07a/index.m3u8
-
-#EXTINF:-1 tvg-id="bhTV" tvg-logo="https://i.postimg.cc/cHqCZYn8/BHtv.png" group-title="Generalistas" tvg-name="bhTV",bhTV
-https://5c3fb01839654.streamlock.net:1963/iptvbhtv/livebhtvtv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ViaX" tvg-logo="https://i.postimg.cc/HkRHVZg3/V-a-X-2023.jpg" group-title="Generalistas" tvg-name="ViaX",ViaX
-http://190.95.220.212:8000/play/a01d/index.m3u8
-
-#EXTINF:-1 tvg-id="Zona Música TV " tvg-logo="https://i.postimg.cc/RCJzkx96/ZONAMUSIC.jpg" group-title="Musicales" tvg-name="Zona Música TV ",Zona Música TV 
-https://srv.panelcast.net/zonatv2023/zonatv2023/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Telemúsica" tvg-logo="https://image.roku.com/developer_channels/prod/826c2efdf3c093d6fef8e61063aa76e0454b018cc3d34da897e53487082d52c6.png" group-title="Musicales" tvg-name="Telemúsica",Telemúsica
-https://canal.mediaserver.com.co/live/telemusica.m3u8
-
-#EXTINF:-1 tvg-id="Amordiscos TV" tvg-logo="https://amordiscostv.com/wp-content/uploads/2022/08/thumbnail_Logo-Amordiscos-600x600-alpha.png" group-title="Musicales" tvg-name="Amordiscos TV",Amordiscos TV
-https://canal.mediaserver.com.co/live/canalamordiscos.m3u8
-
-#EXTINF:-1 tvg-id="eSports Max" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Deportes" tvg-name="eSports Max",eSports Max
-http://vcpar.myplaytv.com/esportsmax/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="33 tvsat" tvg-logo="https://i.postimg.cc/4N4sX8Br/33-tvsat.jpg" group-title="Musicales" tvg-name="33 tvsat",33 tvsat
-https://video2.getstreamhosting.com:19360/8206/8206.m3u8
-
-#EXTINF:-1 tvg-id="CNC Digital" tvg-logo="https://play-lh.googleusercontent.com/a5x8VaDVvMskcJ-FQvcc_JYISud83WBb42g7opg5XuNCVPiIUBFuDuLSBFg2aN7AaQ=w240-h480-rw" group-title="Generalistas" tvg-name="CNC Digital",CNC Digital
-http://bantel.iptvperu.tv:1935/bantel/cncdigital.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ATV" tvg-logo="https://i.postimg.cc/1XgtjdbK/atv.jpg" group-title="Generalistas" tvg-name="ATV",ATV
-http://bantel.iptvperu.tv:1935/transcoderip/atv_t1.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ATV+" tvg-logo="https://i.postimg.cc/XYmdGr5n/atv.jpg" group-title="Generalistas" tvg-name="ATV+",ATV+
-https://linear-258.frequency.stream/dist/vix/258/hls/master/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ATV Sur" tvg-logo="https://i.postimg.cc/1z45XRnw/ATV-Sur.jpg" group-title="Generalistas" tvg-name="ATV Sur",ATV Sur
-http://bantel.iptvperu.tv:1935/transcoderip/atvsurmovil_t6.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ORIGEN TV" tvg-logo="https://i.postimg.cc/JnsFL0GT/ORIGEN-TV.jpg" group-title="Películas" tvg-name="ORIGEN TV",ORIGEN TV
-https://tv.streaming-chile.com:1936/origentv2/origentv2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LIGA 1" tvg-logo="https://i.postimg.cc/Y0RLvC5w/LIGA-1.png" group-title="Deportivos" tvg-name="LIGA 1",LIGA 1
-http://45.173.201.50:4000/play/a04u/index.m3u8
-
-#EXTINF:-1 tvg-id="LIGA 1 MAX" tvg-logo="https://i.postimg.cc/FR0mTPmV/LIGA-1-MAX.jpg" group-title="Deportivos" tvg-name="LIGA 1 MAX",LIGA 1 MAX
-http://45.173.201.50:4000/play/a04t/index.m3u8
-
-#EXTINF:-1 tvg-id="CALTV" tvg-logo="https://i.postimg.cc/28ZPhtTb/CALTV.jpg" group-title="Generalistas" tvg-name="CALTV",CALTV
-http://bantel.iptvperu.tv:1935/astralocal/Calt_tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Matices TV" tvg-logo="https://i.postimg.cc/cHwmGtLG/Matices-TV.jpg" group-title="Generalistas" tvg-name="Matices TV",Matices TV
-https://vdo.grupolimalive.com:3194/live/maticestvlive.m3u8
 
 #EXTINF:-1 tvg-id="TV Tropical" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSILk-jY1zv90_cln_aHQVRYRO2VEvi7tDWxSaym1za11jp-36P7vBbdIQKJbWOEj9Na4Y&usqp=CAU" group-title="Musicales" tvg-name="TV Tropical",TV Tropical
 https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
@@ -1131,24 +948,11 @@ https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
 #EXTINF:-1 tvg-id="SuperToons TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA33000233H_20220824T005421SQUARE.png_20220824005421.png" group-title="Infantiles" tvg-name="SuperToons TV",SuperToons TV
 https://83bff381bbfb42e6b3f6c02b68e1170f.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-es_SuperToonsTV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Mimusica ROMANTICA" tvg-logo="" group-title="Musicales" tvg-name="Mimusica ROMANTICA",Mimusica ROMANTICA
-http://181.119.67.75:16123/play/ch54
-
-#EXTINF:-1 tvg-id="Latin CABLE" tvg-logo="https://i.postimg.cc/Z5SY4ZSB/Latin-CABLE.png" group-title="Generalistas" tvg-name="Latin CABLE",Latin CABLE
-https://mserver.latincable.net/LatinTV/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal B" tvg-logo="https://i.postimg.cc/SR6gskRG/CanalB.jpg" group-title="Generalistas" tvg-name="Canal B",Canal B
-http://bantel.iptvperu.tv:1935/bantel/Canal-B/playlist.m3u8
-
-
 #EXTINF:-1 tvg-id="tv mar La paz" tvg-logo="https://i.postimg.cc/85vJfRV8/tv-mar-la-paz.jpg" group-title="Generalistas" tvg-name="tv mar La paz",tv mar La paz
 https://5fc584f3f19c9.streamlock.net/tvmarlapaz/smil:tvmarlapaz.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tv mar Los Cabos" tvg-logo="https://i.postimg.cc/QNnwdcdN/tv-mar-los-cabos.jpg" group-title="Generalistas" tvg-name="tv mar Los Cabos",tv mar Los Cabos
 https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vallenato Internacional" tvg-logo="https://i.imgur.com/rVKroNW.png" group-title="Musicales" tvg-name="Vallenato Internacional",Vallenato Internacional
-https://59a564764e2b6.streamlock.net/vallenato/Vallenato2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LIGA 1" tvg-logo="https://i.postimg.cc/Y0RLvC5w/LIGA-1.png" group-title="Deportivos" tvg-name="LIGA 1",LIGA 1
 http://pro.boxdigital.org:8080/UserDoce/User2021/162675
@@ -1182,9 +986,6 @@ https://59ec5453559f0.streamlock.net/Latino/smil:WEB/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Retro Music TV" tvg-logo="https://i.postimg.cc/rwMpsMxC/retromusictelevision.png" group-title="Musicales" tvg-name="Retro Music TV",Retro Music TV
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VISIÓN SUR" tvg-logo="https://i.imgur.com/AbZYWEQ.png" group-title="Generalistas" tvg-name="VISIÓN SUR",VISIÓN SUR
-https://ott1.hdlatam.tv/live_abr/webtvVisionSur/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Millenium TV" tvg-logo="https://play-lh.googleusercontent.com/uTetNKtedjE1JM0TYr8bL4accz8BdnDHPHqwM7d35DpnOTMV2Oz7ZJtIGb5vUW6d3ZSt=w240-h480-rw" group-title="Musicales" tvg-name="Millenium TV",Millenium TV
 https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8
