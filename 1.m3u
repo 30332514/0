@@ -945,3 +945,6 @@ https://9b9239cd4c5e49d9b3acd4b6472753d8.mediatailor.us-east-1.amazonaws.com/v1/
 
 #EXTINF:-1 tvg-id="The Pet Collective" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ4500016BH_20230222T012037SQUARE.png_20230222012037.png" group-title="Entretenimiento" tvg-name="The Pet Collective",The Pet Collective
 https://6c3f9c3ead8a4a0888f6cff09728fc91.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-es_ThePetCollective/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Fireplace 4K" tvg-logo="https://i.postimg.cc/qv58d4BC/Fireplace-4k.png" group-title="Entretenimiento" tvg-name="Fireplace 4K",Fireplace 4K
+https://pb-rhq7yj8tne4rm.akamaized.net/Fireplace_4K_SONO20.m3u8
