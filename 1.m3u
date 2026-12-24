@@ -479,7 +479,7 @@ http://190.93.224.42/IPE/index.m3u8
 http://181.78.12.119:16123/play/ch06/index.m3u8
 
 #EXTINF:-1 tvg-id="Discovery Kids" tvg-logo="https://i.postimg.cc/c4PdnmDk/Discovery-Kids.png" group-title="Infantiles" tvg-name="Discovery Kids",Discovery Kids
-https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
+http://190.61.42.218:9000/play/a00s/index.m3u8
 
 #EXTINF:-1 tvg-id="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2014_Disney_Channel_logo.svg/800px-2014_Disney_Channel_logo.svg.png" group-title="Infantiles" tvg-name="Disney Channel",Disney Channel
 https://cdnbarinas.tvzamora.com/disneychannel/playlist.m3u8
@@ -866,16 +866,16 @@ https://cdnbarinas.tvzamora.com/hbomundi/index.m3u8
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 
 #EXTINF:-1 tvg-id="STUDIO UNIVERSAL" tvg-logo="https://i.postimg.cc/jd8BwQXw/STUDIO-UNIVERSAL.jpg" group-title="Películas" tvg-name="STUDIO UNIVERSAL",STUDIO UNIVERSAL
-https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
+http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 
 #EXTINF:-1 tvg-id="UNIVERSAL TV" tvg-logo="https://files.merca20.com/uploads/2018/10/universal-tv-rebranding.jpg" group-title="Películas" tvg-name="UNIVERSAL TV",UNIVERSAL TV
-https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
+http://45.171.64.30:6060/play/a046/index.m3u8
 
 #EXTINF:-1 tvg-id="SONY CHANNEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png" group-title="Películas" tvg-name="SONY CHANNEL",SONY CHANNEL
-https://cdnbarinas.tvzamora.com/sony/index.m3u8
+http://190.93.224.42/SONY-CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-id="SONY MOVIES" tvg-logo="https://i.postimg.cc/BbFV5X9K/SONY-MOVIES.png" group-title="Películas" tvg-name="SONY MOVIES",SONY MOVIES
-https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
+http://45.171.64.30:6060/play/a02l/index.m3u8
 
 #EXTINF:-1 tvg-id="SONY One CINEMA" tvg-logo="https://i.postimg.cc/zvKPSJC8/Sony-One-Cinema.webp" group-title="Películas" tvg-name="SONY One CINEMA",SONY One CINEMA
 https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/7eb4f072-9453-41ba-944e-3dc5b985d5ff/1.m3u8
@@ -902,10 +902,10 @@ https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/
 https://cdnbarinas.tvzamora.com/space/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT" tvg-logo="https://i.postimg.cc/pLPSvP3Y/TNT.jpg" group-title="Películas" tvg-name="TNT",TNT
-https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+http://190.93.224.42/TNT/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT SERIES" tvg-logo="https://i.postimg.cc/zGLgVhmJ/TNT-SERIES.png" group-title="Películas" tvg-name="TNT SERIES",TNT SERIES
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
+http://190.93.224.42/TNT-SERIES/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT NOVELAS" tvg-logo="https://i.postimg.cc/W13gcqtD/TNT-NOVELAS.jpg" group-title="Películas" tvg-name="TNT NOVELAS",TNT NOVELAS
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
