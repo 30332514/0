@@ -96,45 +96,57 @@ https://live-evg8.tv360.bitel.com.pe/bitel/minero/playlist.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Gamarra Channel" tvg-logo="https://i.postimg.cc/cLPpwyz3/GAMARRA-CHANNEL.png" group-title="Generalistas" tvg-name="Gamarra Channel",Gamarra Channel
+#EXTVLCOPT:network-caching=0
 https://vs20.live.opencaster.com/gamarratv_9c41922a/index.m3u8
 
 #EXTINF:-1 tvg-id="Cable Visión Perú" tvg-logo="https://i.postimg.cc/gj7kSZmJ/vnphd.jpg" group-title="Generalistas" tvg-name="Cable Visión Perú",Cable Visión Perú
+#EXTVLCOPT:network-caching=0
 https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 
 #EXTINF:-1 tvg-id="Cable Perú TV" tvg-logo="https://i.postimg.cc/CxzR83J2/Cable-Per-TV.jpg" group-title="Generalistas" tvg-name="Cable Perú TV",Cable Perú TV
+#EXTVLCOPT:network-caching=0
 https://video2.lhdserver.es/cableperu/live.m3u8
 
 #EXTINF:-1 tvg-id="OK TeVe" tvg-logo="https://i.postimg.cc/WpQ58dfd/okteve.jpg" group-title="Generalistas" tvg-name="OK TeVe",OK TeVe
+#EXTVLCOPT:network-caching=0
 https://live.obslivestream.com/oktv/video.m3u8
 
 #EXTINF:-1 tvg-id="BhTv" tvg-logo="https://i.postimg.cc/4y33y2Fx/BhTv.jpg" group-title="Generalistas" tvg-name="BhTv",BhTv
+#EXTVLCOPT:network-caching=0
 https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CA1" tvg-logo="https://i.postimg.cc/kGrfWbBq/CA1.png" group-title="Generalistas" tvg-name="CA1",CA1
 https://srt.grupolimalive.com:8081/canal1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ACTIVA TV" tvg-logo="https://i.postimg.cc/PJWsDhfq/ACTIVA-TV.png" group-title="Generalistas" tvg-name="ACTIVA TV",ACTIVA TV
+#EXTVLCOPT:network-caching=0
 https://tv.canala1.com:8081/nuevolink/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Fuego TV" tvg-logo="https://i.postimg.cc/xdHL6QFh/Fuego-TV.jpg" group-title="Generalistas" tvg-name="Fuego TV",Fuego TV
+#EXTVLCOPT:network-caching=0
 https://ia.cpustream.com/fuegotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="nativa" tvg-logo="https://i.postimg.cc/3NX6zxY7/nativa.png" group-title="Generalistas" tvg-name="nativa",nativa
+#EXTVLCOPT:network-caching=0
 https://oneplay.iptvperu.tv:1936/static/nativa1.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AsiriTV" tvg-logo="https://i.postimg.cc/fLRXs4rs/AsiriTV.jpg" group-title="Generalistas" tvg-name="AsiriTV",AsiriTV
+#EXTVLCOPT:network-caching=0
 https://video2.lhdserver.es/asiritv/live.m3u8
 
 #EXTINF:-1 tvg-id="TV Cosmos" tvg-logo="https://i.postimg.cc/5tcB6Hc8/tvcosmos.jpg" group-title="Generalistas" tvg-name="TV Cosmos",TV Cosmos
+#EXTVLCOPT:network-caching=0
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 
 #EXTINF:-1 tvg-id="SOL TV" tvg-logo="https://i.postimg.cc/vTNP1hCH/soltv.png" group-title="Generalistas" tvg-name="SOL TV",SOL TV
+#EXTVLCOPT:network-caching=0
 https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OZONO TV" tvg-logo="https://i.postimg.cc/9M7TSgmJ/OZONO.jpg" group-title="Generalistas" tvg-name="OZONO TV",OZONO TV
 https://5790d294af2dc.streamlock.net/8062/8062/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Oasis RTV" tvg-logo="https://i.postimg.cc/fyxRpYkk/Oasis-RTV.jpg" group-title="Generalistas" tvg-name="Oasis RTV",Oasis RTV
+#EXTVLCOPT:network-caching=0
 https://srt.grupolimalive.com:8081/oasistv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV Norte" tvg-logo="https://i.postimg.cc/Jzy54q6L/TV-Norte.png" group-title="Generalistas" tvg-name="TV Norte",TV Norte
