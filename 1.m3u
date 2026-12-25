@@ -1,185 +1,141 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="Latina" tvg-logo="https://i.postimg.cc/J055jRLP/latina.jpg" group-title="Generalistas" tvg-name="Latina",Latina
-#EXTVLCOPT:network-caching=1000
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Latina Clasicos" tvg-logo="https://i.postimg.cc/J055jRLP/latina.jpg" group-title="Generalistas" tvg-name="Latina Clasicos",Latina Clasicos
-#EXTVLCOPT:network-caching=1000
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="América TV" tvg-logo="https://i.imgur.com/5j8Jupeb.jpg" group-title="Generalistas" tvg-name="América TV",América TV
-#EXTVLCOPT:network-caching=1000
 http://190.93.224.42/AMERICA-TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Panamericana TV" tvg-logo="https://i.postimg.cc/mr3kLkNX/panamericanatv.jpg" group-title="Generalistas" tvg-name="Panamericana TV",Panamericana TV
-#EXTVLCOPT:network-caching=1000
 http://190.93.224.42/PANAMERICANA/index.m3u8
 
 #EXTINF:-1 tvg-id="ATV" tvg-logo="https://i.postimg.cc/1XgtjdbK/atv.jpg" group-title="Generalistas" tvg-name="ATV",ATV
-#EXTVLCOPT:network-caching=1000
 http://190.93.224.42/ATV/index.m3u8
 
 #EXTINF:-1 tvg-id="ATV+" tvg-logo="https://i.postimg.cc/XYmdGr5n/atv.jpg" group-title="Generalistas" tvg-name="ATV+",ATV+
-#EXTVLCOPT:network-caching=1000
 http://190.93.224.42/ATV-PLUS/index.m3u8
 
 #EXTINF:-1 tvg-id="ATV Sur" tvg-logo="https://i.postimg.cc/1z45XRnw/ATV-Sur.jpg" group-title="Generalistas" tvg-name="ATV Sur",ATV Sur
-#EXTVLCOPT:network-caching=0
 http://190.93.224.42/ATV-SUR/index.m3u8
 
 #EXTINF:-1 tvg-id="Global Televisión" tvg-logo="https://i.postimg.cc/Gh9gshL0/Global-Televisi-n.png" group-title="Generalistas" tvg-name="Global Televisión",Global Televisión
-#EXTVLCOPT:network-caching=1000
 https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/bitel/global_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV Perú" tvg-logo="https://i.postimg.cc/G28B3QZr/TV-Per.png" group-title="Generalistas" tvg-name="TV Perú",TV Perú
-#EXTVLCOPT:network-caching=1000
 http://190.93.224.42/TV-PERU/index.m3u8
 
 #EXTINF:-1 tvg-id="TV Perú Noticias" tvg-logo="https://i.postimg.cc/CLjqfcdx/TV-Per-Noticias.png" group-title="Generalistas" tvg-name="TV Perú Noticias",TV Perú Noticias
-#EXTVLCOPT:network-caching=1000
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
 
 #EXTINF:-1 tvg-id="Nacional Tv Perú" tvg-logo="https://i.postimg.cc/c1cR2HKd/Nacional-Tv-Per.jpg" group-title="Generalistas" tvg-name="Nacional Tv Perú",Nacional Tv Perú
-#EXTVLCOPT:network-caching=1000
 https://play.agenciastreaming.com:8081/nacionaltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CTV Perú" tvg-logo="https://i.postimg.cc/HWS78G7K/CTV-Per.jpg" group-title="Generalistas" tvg-name="CTV Perú",CTV Perú
-#EXTVLCOPT:network-caching=1000
 https://ca2.oxira.net.pe/ctvperu-live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RCR TV" tvg-logo="https://www.rcrperu.com/wp-content/uploads/2019/10/logo-rcr.png" group-title="Generalistas" tvg-name="RCR TV",RCR TV
-#EXTVLCOPT:network-caching=1000
 https://5949aa132c8fb.streamlock.net:1963/iptvrcrperu/livercrperutv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Radio TV Perú" tvg-logo="https://i.postimg.cc/B6ywnPft/Radio-TV-Per.png" group-title="Generalistas" tvg-name="Radio TV Perú",Radio TV Perú
-#EXTVLCOPT:network-caching=1000
 https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CANAL N" tvg-logo="https://i.postimg.cc/L63qnBQF/canalN.jpg" group-title="Generalistas" tvg-name="CANAL N",CANAL N
-#EXTVLCOPT:network-caching=1000
 http://190.108.91.206:9050/play/a0bd/index.m3u8
 
 #EXTINF:-1 tvg-id="RPP TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/RPP_TV_-_2017_logo.png" group-title="Generalistas" tvg-name="RPP TV",RPP TV
-#EXTVLCOPT:network-caching=1000
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PBO TV" tvg-logo="https://i.postimg.cc/Pxt2fd3R/PBO.jpg" group-title="Generalistas" tvg-name="PBO TV",PBO TV
-#EXTVLCOPT:network-caching=1000
 https://live-evg11.tv360.bitel.com.pe/bitel/pbo_abr/bitel/pbo_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Exitosa TV" tvg-logo="https://i.postimg.cc/Gm20cgx6/exitosa.jpg" group-title="Generalistas" tvg-name="Exitosa TV",Exitosa TV
-#EXTVLCOPT:network-caching=1000
 https://live-evg5.tv360.bitel.com.pe/bitel/exitosa_abr/bitel/exitosa_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Willax TV" tvg-logo="https://i.postimg.cc/2yyS7wpM/willaxtv.jpg" group-title="Generalistas" tvg-name="Willax TV",Willax TV
-#EXTVLCOPT:network-caching=1000
 http://190.93.224.42/WILLAX/index.m3u8
 
 #EXTINF:-1 tvg-id="Conecta2TV" tvg-logo="https://i.postimg.cc/htyrk3hh/conecta2tv.jpg" group-title="Generalistas" tvg-name="Conecta2TV",Conecta2TV
-#EXTVLCOPT:network-caching=1000
 https://live.obslivestream.com/conecta2/index.m3u8
 
 #EXTINF:-1 tvg-id="Trivu" tvg-logo="https://i.imgur.com/QrUYjOS.png" group-title="Generalistas" tvg-name="Trivu",Trivu
-#EXTVLCOPT:network-caching=1000
 https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103_output_0.m3u8
 
 #EXTINF:-1 tvg-id="ALACOCINA TV" tvg-logo="https://i.postimg.cc/pdPFZ7fR/Alacocina-Tv.jpg" group-title="Generalistas" tvg-name="ALACOCINA TV",ALACOCINA TV
-#EXTVLCOPT:network-caching=1000
 https://live-evg13.tv360.bitel.com.pe/bitel_alacocina/alacocinaSRT-TRA_abr/bitel_alacocina/alacocinaSRT-TRA_360p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Rumbo Minero" tvg-logo="https://i.postimg.cc/6QQQTNVM/Rumbo-Minero.jpg" group-title="Generalistas" tvg-name="Rumbo Minero",Rumbo Minero
-#EXTVLCOPT:network-caching=1000
 https://live-evg8.tv360.bitel.com.pe/bitel/minero/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleLima" tvg-logo="https://i.postimg.cc/wjw3367d/TeleLima.jpg" group-title="Generalistas" tvg-name="TeleLima",TeleLima
-#EXTVLCOPT:network-caching=1000
 https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Gamarra Channel" tvg-logo="https://i.postimg.cc/cLPpwyz3/GAMARRA-CHANNEL.png" group-title="Generalistas" tvg-name="Gamarra Channel",Gamarra Channel
-#EXTVLCOPT:network-caching=1000
 https://vs20.live.opencaster.com/gamarratv_9c41922a/index.m3u8
 
 #EXTINF:-1 tvg-id="Cable Visión Perú" tvg-logo="https://i.postimg.cc/gj7kSZmJ/vnphd.jpg" group-title="Generalistas" tvg-name="Cable Visión Perú",Cable Visión Perú
-#EXTVLCOPT:network-caching=1000
 https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 
 #EXTINF:-1 tvg-id="Cable Perú TV" tvg-logo="https://i.postimg.cc/CxzR83J2/Cable-Per-TV.jpg" group-title="Generalistas" tvg-name="Cable Perú TV",Cable Perú TV
-#EXTVLCOPT:network-caching=1000
 https://video2.lhdserver.es/cableperu/live.m3u8
 
 #EXTINF:-1 tvg-id="OK TeVe" tvg-logo="https://i.postimg.cc/WpQ58dfd/okteve.jpg" group-title="Generalistas" tvg-name="OK TeVe",OK TeVe
-#EXTVLCOPT:network-caching=1000
 https://live.obslivestream.com/oktv/video.m3u8
 
 #EXTINF:-1 tvg-id="BhTv" tvg-logo="https://i.postimg.cc/4y33y2Fx/BhTv.jpg" group-title="Generalistas" tvg-name="BhTv",BhTv
-#EXTVLCOPT:network-caching=1000
 https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CA1" tvg-logo="https://i.postimg.cc/kGrfWbBq/CA1.png" group-title="Generalistas" tvg-name="CA1",CA1
-#EXTVLCOPT:network-caching=1000
 https://srt.grupolimalive.com:8081/canal1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ACTIVA TV" tvg-logo="https://i.postimg.cc/PJWsDhfq/ACTIVA-TV.png" group-title="Generalistas" tvg-name="ACTIVA TV",ACTIVA TV
-#EXTVLCOPT:network-caching=1000
 https://tv.canala1.com:8081/nuevolink/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Fuego TV" tvg-logo="https://i.postimg.cc/xdHL6QFh/Fuego-TV.jpg" group-title="Generalistas" tvg-name="Fuego TV",Fuego TV
-#EXTVLCOPT:network-caching=1000
 https://ia.cpustream.com/fuegotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="nativa" tvg-logo="https://i.postimg.cc/3NX6zxY7/nativa.png" group-title="Generalistas" tvg-name="nativa",nativa
-#EXTVLCOPT:network-caching=1000
 https://oneplay.iptvperu.tv:1936/static/nativa1.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AsiriTV" tvg-logo="https://i.postimg.cc/fLRXs4rs/AsiriTV.jpg" group-title="Generalistas" tvg-name="AsiriTV",AsiriTV
-#EXTVLCOPT:network-caching=1000
 https://video2.lhdserver.es/asiritv/live.m3u8
 
 #EXTINF:-1 tvg-id="TV Cosmos" tvg-logo="https://i.postimg.cc/5tcB6Hc8/tvcosmos.jpg" group-title="Generalistas" tvg-name="TV Cosmos",TV Cosmos
-#EXTVLCOPT:network-caching=1000
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 
 #EXTINF:-1 tvg-id="SOL TV" tvg-logo="https://i.postimg.cc/vTNP1hCH/soltv.png" group-title="Generalistas" tvg-name="SOL TV",SOL TV
-#EXTVLCOPT:network-caching=1000
 https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OZONO TV" tvg-logo="https://i.postimg.cc/9M7TSgmJ/OZONO.jpg" group-title="Generalistas" tvg-name="OZONO TV",OZONO TV
 https://5790d294af2dc.streamlock.net/8062/8062/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Oasis RTV" tvg-logo="https://i.postimg.cc/fyxRpYkk/Oasis-RTV.jpg" group-title="Generalistas" tvg-name="Oasis RTV",Oasis RTV
-#EXTVLCOPT:network-caching=0
 https://srt.grupolimalive.com:8081/oasistv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV Norte" tvg-logo="https://i.postimg.cc/Jzy54q6L/TV-Norte.png" group-title="Generalistas" tvg-name="TV Norte",TV Norte
-#EXTVLCOPT:network-caching=1000
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Piura TV" tvg-logo="https://i.postimg.cc/Jh4b2wmM/Piura-TV.jpg" group-title="Generalistas" tvg-name="Piura TV",Piura TV
-#EXTVLCOPT:network-caching=1000
 https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CTC" tvg-logo="https://i.postimg.cc/QMJytGDP/CTC.jpg" group-title="Generalistas" tvg-name="CTC",CTC
-#EXTVLCOPT:network-caching=1000
 https://live-evg7.tv360.bitel.com.pe/bitel/ctc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MILENIAL TV" tvg-logo="https://i.postimg.cc/RVL6C7Lt/MILENIAL-TV.jpg" group-title="Generalistas" tvg-name="MILENIAL TV",MILENIAL TV
-#EXTVLCOPT:network-caching=1000
 https://live-evg5.tv360.bitel.com.pe/bitel/milenial/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Onda Digital TV" tvg-logo="https://i.postimg.cc/KzJYTWWt/ondadigitaltv.jpg" group-title="Generalistas" tvg-name="Onda Digital TV",Onda Digital TV
 https://live.ondadigitaltv.com/ODTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Onda Digital TV2" tvg-logo="https://i.postimg.cc/vB9LyfYJ/ondadigitaltv2.png" group-title="Generalistas" tvg-name="Onda Digital TV2",Onda Digital TV2
-#EXTVLCOPT:network-caching=1000
 https://live.ondadigitaltv.com/ODTV2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Región TV" tvg-logo="https://i.postimg.cc/6qMM7twM/Regi-n-TV.jpg" group-title="Generalistas" tvg-name="Región TV",Región TV
-#EXTVLCOPT:network-caching=1000
 https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SEÑAL PERÚ" tvg-logo="https://i.postimg.cc/t7Qhb01M/SE-AL-PER.jpg" group-title="Generalistas" tvg-name="SEÑAL PERÚ",SEÑAL PERÚ
-#EXTVLCOPT:network-caching=1000
 https://livestream.perucast.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="USMPTV" tvg-logo="https://i.postimg.cc/B6Cf6xpg/usmptv.png" group-title="Generalistas" tvg-name="USMPTV",USMPTV
@@ -187,43 +143,33 @@ https://livestream.perucast.com/hls/stream.m3u8
 https://stream.usmptvmedia.net.pe/hls/web_hls/index.m3u8
 
 #EXTINF:-1 tvg-id="CAYETANO PLUS" tvg-logo="http://imgfz.com/i/bnEvL7P.jpeg" group-title="Generalistas" tvg-name="CAYETANO PLUS",CAYETANO PLUS
-#EXTVLCOPT:network-caching=1000
 https://stream.cayetano.plus:3701/multi_web/play_1080.m3u8
 
 #EXTINF:-1 tvg-id="Unitel Perú" tvg-logo="https://i.postimg.cc/P5ChC09D/Unitel-Peru.jpg" group-title="Generalistas" tvg-name="Unitel Perú",Unitel Perú
-#EXTVLCOPT:network-caching=1000
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 
 #EXTINF:-1 tvg-id="Neo TV" tvg-logo="https://i.postimg.cc/0N3CkChK/Neo-TV.jpg" group-title="Generalistas" tvg-name="Neo TV",Neo TV
-#EXTVLCOPT:network-caching=1000
 https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Lider TV" tvg-logo="https://i.postimg.cc/7Y6wmP9m/Lider-TV.jpg" group-title="Generalistas" tvg-name="Lider TV",Lider TV
-#EXTVLCOPT:network-caching=1000
 https://chankillo.agenciastreaming.com/lidertv/index.m3u8
 
 #EXTINF:-1 tvg-id="TEVESUR" tvg-logo="https://i.postimg.cc/7LMjL65h/TEVESUR.jpg" group-title="Generalistas" tvg-name="TEVESUR",TEVESUR
-#EXTVLCOPT:network-caching=1000
 https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VISIÓN SUR" tvg-logo="https://i.postimg.cc/gcLkKx2Q/VISI-N-SUR.jpg" group-title="Generalistas" tvg-name="VISIÓN SUR",VISIÓN SUR
-#EXTVLCOPT:network-caching=1000
 https://ott1.hdlatam.tv/live_abr/webtvVisionSur/live/Ia6tBZUR_4yptRX0C/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV WANKA" tvg-logo="https://i.postimg.cc/s2B6RGS9/TV-WANKA.jpg" group-title="Generalistas" tvg-name="TV WANKA",TV WANKA
-#EXTVLCOPT:network-caching=1000
 https://play.agenciastreaming.com:8081/tvwanka/video.m3u8
 
 #EXTINF:-1 tvg-id="SUPER CANAL" tvg-logo="https://i.postimg.cc/QCHNsb8x/SUPER-CANAL.jpg" group-title="Generalistas" tvg-name="SUPER CANAL",SUPER CANAL
-#EXTVLCOPT:network-caching=1000
 https://live.obslivestream.com/supercanal/index.m3u8
 
 #EXTINF:-1 tvg-id="Cadena TV" tvg-logo="https://i.imgur.com/stvzqzd.png" group-title="Generalistas" tvg-name="Cadena TV",Cadena TV
-#EXTVLCOPT:network-caching=1000
 https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
 
 #EXTINF:-1 tvg-id="Cajamarca TV" tvg-logo="https://i.postimg.cc/wvwFy6QH/cajamarcatv.jpg" group-title="Generalistas" tvg-name="Cajamarca TV",Cajamarca TV
-#EXTVLCOPT:network-caching=1000
 https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 
 #EXTINF:-1 tvg-id="CREO TV" tvg-logo="https://i.postimg.cc/SQgfR8Kc/creotv.jpg" group-title="Generalistas" tvg-name="CREO TV",CREO TV
