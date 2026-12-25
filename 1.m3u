@@ -492,7 +492,7 @@ http://190.93.224.42/DISNEY-JR/index.m3u8
 http://190.93.224.42/NICK/index.m3u8
 
 #EXTINF:-1 tvg-id="Nick Jr." tvg-logo="https://i.postimg.cc/k4B2CyfQ/Nick-Jr.png" group-title="Infantiles" tvg-name="Nick Jr.",Nick Jr.
-https://cdnbarinas.tvzamora.com/nickjr/index.m3u8
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-logo="https://i.postimg.cc/0NY9xmKk/cartoonnetworklatino.png" group-title="Infantiles" tvg-name="Cartoon Network",Cartoon Network
 http://45.171.64.30:6060/play/a01h/index.m3u8
