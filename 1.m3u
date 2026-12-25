@@ -374,7 +374,7 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/estrellaa-estrellatv-samsungus/playlis
 https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-id="Telemundo Internacional" tvg-logo="https://i.postimg.cc/14xq0vJy/Telemundo-Internacional.png" group-title="Generalistas"" tvg-name="Telemundo Internacional",Telemundo Internacional
-http://45.171.64.30:6060/play/a02i/index.m3u8
+http://190.93.224.42/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-id="Telemundo Puerto Rico" tvg-logo="https://i.postimg.cc/htpS68JK/Telemundo-Puerto-Rico.png" group-title="Generalistas"" tvg-name="Telemundo Puerto Rico",Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
@@ -479,7 +479,7 @@ http://190.93.224.42/IPE/index.m3u8
 http://181.78.12.119:16123/play/ch06/index.m3u8
 
 #EXTINF:-1 tvg-id="Discovery Kids" tvg-logo="https://i.postimg.cc/c4PdnmDk/Discovery-Kids.png" group-title="Infantiles" tvg-name="Discovery Kids",Discovery Kids
-http://190.61.42.218:9000/play/a00s/index.m3u8
+http://190.93.224.42/DISCOVERY-KIDS/index.m3u8
 
 #EXTINF:-1 tvg-id="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2014_Disney_Channel_logo.svg/800px-2014_Disney_Channel_logo.svg.png" group-title="Infantiles" tvg-name="Disney Channel",Disney Channel
 http://45.171.64.30:6060/play/a03x/index.m3u8
@@ -638,7 +638,7 @@ http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 http://209.14.98.47:8000/play/a0ue/index.m3u8
 
 #EXTINF:-1 tvg-id="film & arts" tvg-logo="https://i.postimg.cc/9M9KSrvW/film-arts.jpg" group-title="Generalistas" tvg-name="film & arts",film & arts
-http://45.171.64.30:6060/play/a02f/index.m3u8
+http://190.93.224.42/FILM-AND-ARTS/index.m3u8
 
 #EXTINF:-1 tvg-id="DW Español" tvg-logo="https://i.postimg.cc/vBYv5k2v/dwespa-ol.png" group-title="Informativos" tvg-name="DW Español",DW Español
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
@@ -812,7 +812,7 @@ https://cdnbarinas.tvzamora.com/food_network/index.m3u8
 http://45.171.64.30:6060/play/a03a/index.m3u8
 
 #EXTINF:-1 tvg-id="FX" tvg-logo="https://i.postimg.cc/fLY4PqYM/FX.png" group-title="Películas" tvg-name="FX",FX
-http://45.171.64.30:6060/play/a02j/index.m3u8
+http://190.93.224.42/FX/index.m3u8
 
 #EXTINF:-1 tvg-id="A&E" tvg-logo="https://i.postimg.cc/FRhqVQ9X/A-E.png" group-title="Películas" tvg-name="A&E",A&E
 http://45.171.64.30:6060/play/a02g/index.m3u8
@@ -833,13 +833,13 @@ http://45.171.64.30:6060/play/a04a/index.m3u8
 http://45.171.64.30:6060/play/a014/index.m3u8
 
 #EXTINF:-1 tvg-id="DHE" tvg-logo="http://x.playerlatino.live/dhe.png" group-title="Películas" tvg-name="DHE",DHE
-http://45.171.64.30:6060/play/a02m/index.m3u8
+http://190.93.224.42/DHE/index.m3u8
 
 #EXTINF:-1 tvg-id="E! Entertairment" tvg-logo="https://i.postimg.cc/cLJ5dy7V/E-Entertairment.jpg" group-title="Películas" tvg-name="E! Entertairment",E! Entertairment
 http://45.171.64.30:6060/play/a02e/index.m3u8
 
 #EXTINF:-1 tvg-id="GOLDEN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/320px-Canal_Golden_logo.svg.png" group-title="Películas" tvg-name="GOLDEN",GOLDEN
-http://45.171.64.30:6060/play/a013/index.m3u8
+http://190.93.224.42/GOLDEN/index.m3u8
 
 #EXTINF:-1 tvg-id="Warner Channel" tvg-logo="http://x.playerlatino.live/warnerchannel.png" group-title="Películas" tvg-name="Warner Channel",Warner Channel
 http://45.171.64.30:6060/play/a03b/index.m3u8
@@ -848,13 +848,13 @@ http://45.171.64.30:6060/play/a03b/index.m3u8
 http://45.171.64.30:6060/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO 2" tvg-logo="https://i.postimg.cc/P5NQGqDf/HBO2.png" group-title="Películas" tvg-name="HBO 2",HBO 2
-http://45.171.64.30:6060/play/a00i/index.m3u8
+http://190.93.224.42/HBO-2/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO PLUS" tvg-logo="https://i.postimg.cc/MTzcSsLy/HBO.png" group-title="Películas" tvg-name="HBO PLUS",HBO PLUS
-http://45.171.64.30:6060/play/a00j/index.m3u8
+http://190.93.224.42/HBO-PLUS/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO FAMILY" tvg-logo="https://i.postimg.cc/xT1bLS0L/HBO-FAMILY.png" group-title="Películas" tvg-name="HBO FAMILY",HBO FAMILY
-http://45.171.64.30:6060/play/a00k/index.m3u8
+http://190.93.224.42/HBO-FAMILY/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO POP" tvg-logo="https://i.postimg.cc/W1Pq8bnj/HBO-POP.png" group-title="Películas" tvg-name="HBO POP",HBO POP
 http://181.224.255.210:8001/play/a0on/index.m3u8
@@ -863,7 +863,7 @@ http://181.224.255.210:8001/play/a0on/index.m3u8
 http://181.224.255.210:8001/play/a0rf/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO XTREME" tvg-logo="https://i.postimg.cc/Bbs3V6mp/HBO-XTREME.png" group-title="Películas" tvg-name="HBO XTREME",HBO XTREME
-http://45.171.64.30:6060/play/a00l/index.m3u8
+http://190.93.224.42/HBO-XTREME/index.m3u8
 
 #EXTINF:-1 tvg-id="STUDIO UNIVERSAL" tvg-logo="https://i.postimg.cc/jd8BwQXw/STUDIO-UNIVERSAL.jpg" group-title="Películas" tvg-name="STUDIO UNIVERSAL",STUDIO UNIVERSAL
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
@@ -899,7 +899,7 @@ https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/
 https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/220d4192-20c7-4d70-99ed-80a15a4d7464/1.m3u8
 
 #EXTINF:-1 tvg-id="SPACE" tvg-logo="https://i.postimg.cc/0NNS5f6t/SPACE.jpg" group-title="Películas" tvg-name="SPACE",SPACE
-http://45.171.64.30:6060/play/a04n/index.m3u8
+http://190.93.224.42/SPACE/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT" tvg-logo="https://i.postimg.cc/pLPSvP3Y/TNT.jpg" group-title="Películas" tvg-name="TNT",TNT
 http://190.93.224.42/TNT/index.m3u8
