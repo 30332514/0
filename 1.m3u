@@ -253,14 +253,17 @@ https://streamtv.mediasector.es/hls/activatv/index.m3u8
 #EXTINF:-1 tvg-id="VENUS MEDIA" tvg-logo="https://www.venus.com.py/wp-content/uploads/2019/05/logo2-large@2x.png" group-title="Musicales" tvg-name="VENUS MEDIA",VENUS MEDIA
 https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Deluxe Music Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c9586bb20d5d3b912d6a1d7ee4aca0e8.webp" group-title="Musicales" tvg-name="Deluxe Music Tv",Deluxe Music Tv
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-
 #EXTINF:-1 tvg-id="FreeTV HITS" tvg-logo="https://i.postimg.cc/85SJJmvT/Free-TV-Hits.jpg" group-title="Musicales" tvg-name="FreeTV HITS",FreeTV HITS
 https://aka-live1050.delivery.roku.com/54cab157-8bd1-4965-a044-b57fb015c885/t2-origin/out/v1/live.m3u8
 
 #EXTINF:-1 tvg-id="Teleritmo" tvg-logo="https://www.lyngsat.com/logo/tv/tt/teleritmo-mx.png" group-title="Musicales" tvg-name="Teleritmo",Teleritmo
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+
+#EXTINF:-1 tvg-id="Deluxe Music Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c9586bb20d5d3b912d6a1d7ee4aca0e8.webp" group-title="Musicales" tvg-name="Deluxe Music Tv",Deluxe Music Tv
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1 tvg-id="Vintage Music TV" tvg-logo="https://i.postimg.cc/qvysSRDb/Vintage-Music.png" group-title="Musicales" tvg-name="Vintage Music TV",Vintage Music TV
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Afrobeats" tvg-logo="https://i.imgur.com/HL7fwzt.png" group-title="Musicales" tvg-name="Afrobeats",Afrobeats
 https://stream.ecable.tv/afrobeats/tracks-v1a1/playlist.m3u8
