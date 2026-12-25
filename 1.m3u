@@ -862,6 +862,9 @@ http://181.224.255.210:8001/play/a0rf/index.m3u8
 #EXTINF:-1 tvg-id="HBO XTREME" tvg-logo="https://i.postimg.cc/Bbs3V6mp/HBO-XTREME.png" group-title="Películas" tvg-name="HBO XTREME",HBO XTREME
 http://190.93.224.42/HBO-XTREME/index.m3u8
 
+#EXTINF:-1 tvg-id="HBO SIGNATURE" tvg-logo="https://i.postimg.cc/2yt3bzhH/HBO-SIGNATURE.png" group-title="Películas" tvg-name="HBO SIGNATURE",HBO SIGNATURE
+http://190.93.224.42/HBO-SIGNATURE/index.m3u8
+
 #EXTINF:-1 tvg-id="STUDIO UNIVERSAL" tvg-logo="https://i.postimg.cc/jd8BwQXw/STUDIO-UNIVERSAL.jpg" group-title="Películas" tvg-name="STUDIO UNIVERSAL",STUDIO UNIVERSAL
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 
