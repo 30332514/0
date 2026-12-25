@@ -804,7 +804,7 @@ https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="D película" tvg-logo="https://i.postimg.cc/nzHpKkfM/D-pel-cula.png" group-title="Películas" tvg-name="D película",D película
-https://cdnbarinas.tvzamora.com/depelicula/index.m3u8
+http://45.226.205.243:48000/play/a03p/index.m3u8
 
 #EXTINF:-1 tvg-id="food network" tvg-logo="https://i.postimg.cc/7LNMQxdX/food-network.jpg" group-title="Películas" tvg-name="food network",food network
 https://cdnbarinas.tvzamora.com/food_network/index.m3u8
@@ -834,7 +834,7 @@ http://45.171.64.30:6060/play/a04a/index.m3u8
 http://45.171.64.30:6060/play/a014/index.m3u8
 
 #EXTINF:-1 tvg-id="DHE" tvg-logo="http://x.playerlatino.live/dhe.png" group-title="Películas" tvg-name="DHE",DHE
-http://190.93.224.42/DHE/index.m3u8
+http://45.226.205.243:48000/play/a04e/index.m3u8
 
 #EXTINF:-1 tvg-id="E! Entertairment" tvg-logo="https://i.postimg.cc/cLJ5dy7V/E-Entertairment.jpg" group-title="Películas" tvg-name="E! Entertairment",E! Entertairment
 http://45.171.64.30:6060/play/a02e/index.m3u8
