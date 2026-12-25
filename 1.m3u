@@ -816,7 +816,7 @@ http://45.171.64.30:6060/play/a03a/index.m3u8
 http://190.93.224.42/FX/index.m3u8
 
 #EXTINF:-1 tvg-id="A&E" tvg-logo="https://i.postimg.cc/FRhqVQ9X/A-E.png" group-title="Películas" tvg-name="A&E",A&E
-http://45.171.64.30:6060/play/a02g/index.m3u8
+http://190.93.224.42/AYE/index.m3u8
 
 #EXTINF:-1 tvg-id="AMC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/AMC_logo_2016.svg/1280px-AMC_logo_2016.svg.png" group-title="Películas" tvg-name="AMC",AMC
 http://45.171.64.30:6060/play/a02h/index.m3u8
@@ -878,26 +878,29 @@ http://190.93.224.42/SONY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SONY MOVIES" tvg-logo="https://i.postimg.cc/BbFV5X9K/SONY-MOVIES.png" group-title="Películas" tvg-name="SONY MOVIES",SONY MOVIES
 http://45.171.64.30:6060/play/a02l/index.m3u8
 
+#EXTINF:-1 tvg-id="SONY CINE" tvg-logo="https://i.postimg.cc/tJwW26mb/SONY-CINE.jpg" group-title="Películas" tvg-name="SONY MOVIES",SONY CINE
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+
 #EXTINF:-1 tvg-id="SONY One CINEMA" tvg-logo="https://i.postimg.cc/zvKPSJC8/Sony-One-Cinema.webp" group-title="Películas" tvg-name="SONY One CINEMA",SONY One CINEMA
-https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/7eb4f072-9453-41ba-944e-3dc5b985d5ff/1.m3u8
+https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SONY One ÉXITOS" tvg-logo="https://i.postimg.cc/CKR7shYy/Sony-One-Exitos.webp" group-title="Películas" tvg-name="SONY One ÉXITOS",SONY One ÉXITOS
-https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/251cc123-2b32-4a0e-8e3b-e7b55cbb5884/1.m3u8
+https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SONY One HITS ACCIÓN" tvg-logo="https://i.postimg.cc/Qxjqnks7/Sony-One-Hits-Accion.webp" group-title="Películas" tvg-name="SONY One HITS ACCIÓN",SONY One HITS ACCIÓN
-https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/0a641c53-71d8-4256-b8e2-8a59dc714c36/1.m3u8
+https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SONY One HITS COMEDIA" tvg-logo="https://i.postimg.cc/2j7Qvbvx/Sony-One-Hits-Comedia.webp" group-title="Películas" tvg-name="SONY One HITS COMEDIA",SONY One HITS COMEDIA
-https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/5a003bca-9532-41a0-89e9-b07e3f88cc47/1.m3u8
+https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SONY One NOVELAS" tvg-logo="https://i.postimg.cc/rFzDmK9w/Sony-One-Novelas.webp" group-title="Películas" tvg-name="SONY One NOVELAS",SONY One NOVELAS
-https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/bb3354e5-903d-4028-8748-fe7bb804dfff/1.m3u8
+https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SONY One SERIES COMEDIA" tvg-logo="https://i.postimg.cc/85P100y2/Sony-One-Series-Comedia.webp" group-title="Películas" tvg-name="SONY One SERIES COMEDIA",SONY One SERIES COMEDIA
-https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/d9e70aa3-9bd6-4ea2-bc9d-1e842fc384e7/1.m3u8
+https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SONY One THE BLACKLIST" tvg-logo="https://i.postimg.cc/ydZztCh4/Sony-One-The-Blacklist.webp" group-title="Películas" tvg-name="SONY One THE BLACKLIST",SONY One THE BLACKLIST
-https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/220d4192-20c7-4d70-99ed-80a15a4d7464/1.m3u8
+https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SPACE" tvg-logo="https://i.postimg.cc/0NNS5f6t/SPACE.jpg" group-title="Películas" tvg-name="SPACE",SPACE
 http://190.93.224.42/SPACE/index.m3u8
