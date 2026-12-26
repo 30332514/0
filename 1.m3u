@@ -571,15 +571,23 @@ https://live.telemadrid.cross-media.es/6389770474112/eu-central-1/6416060453001/
 #EXTINF:-1 tvg-id="cmm" tvg-logo="https://i.postimg.cc/c4nPFvTT/cmm.jpg" group-title="Generalistas" tvg-name="cmm",cmm
 https://cmmlv1ta.cdn.mangomolo.com/cmm/smil:cmm.stream.smil/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-logo="https://i.postimg.cc/ZKdkzVdb/canalsur.jpg" group-title="Generalistas" tvg-name="Canal Sur Andalucía",Canal Sur Andalucía
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2_1.m3u8
+#EXTINF:-1 tvg-id="Andalucía TV" tvg-logo="" group-title="Generalistas" tvg-name="Andalucía TV",Andalucía TV
+http://90.163.85.113:8093/stream/38/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal Andalucia Cocina" tvg-logo="https://i.postimg.cc/ryNqVKDs/Canal-Andalucia-Cocina.jpg" group-title="Generalistas" tvg-name="Canal Andalucia Cocina",Canal Andalucia Cocina
-https://cloud.fastchannel.es/mic/manifiest/hls/acocina/acocina.m3u8
+#EXTINF:-1 tvg-id="Canal Sur" tvg-logo="" group-title="Generalistas" tvg-name="Canal Sur",Canal Sur
+http://90.163.85.113:8093/stream/34/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal Sur 2" tvg-logo="" group-title="Generalistas" tvg-name="Canal Sur 2",Canal Sur 2
+http://90.163.85.113:8093/stream/31/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal Sur Noticias" tvg-logo="" group-title="Generalistas" tvg-name="Canal Sur Noticias",Canal Sur Noticias
 https://rtva-channel42.flumotion.cloud/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-logo="https://i.postimg.cc/ZKdkzVdb/canalsur.jpg" group-title="Generalistas" tvg-name="Canal Sur Andalucía",Canal Sur Andalucía
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+
+#EXTINF:-1 tvg-id="Canal Andalucia Cocina" tvg-logo="https://i.postimg.cc/ryNqVKDs/Canal-Andalucia-Cocina.jpg" group-title="Generalistas" tvg-name="Canal Andalucia Cocina",Canal Andalucia Cocina
+https://cloud.fastchannel.es/mic/manifiest/hls/acocina/acocina.m3u8
 
 #EXTINF:-1 tvg-id="Canal Extremadura" tvg-logo="https://miguia.tv/channels/big_44@2x.png" group-title="Generalistas" tvg-name="Canal Extremadura",Canal Extremadura
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
