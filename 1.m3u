@@ -622,6 +622,21 @@ https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/bmad.
 #EXTINF:-1 tvg-id="Boing" tvg-logo="https://miguia.tv/channels/big_17.png" group-title="Generalistas" tvg-name="Boing",Boing
 https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/boing.mpd
 
+#EXTINF:-1 tvg-id="Squirrel" tvg-logo="" group-title="Generalistas"" tvg-name="Squirrel",Squirrel
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="Squirrel 2" tvg-logo="" group-title="Generalistas"" tvg-name="Squirrel 2",Squirrel 2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="BOM Cine" tvg-logo="" group-title="Generalistas"" tvg-name="BOM Cine",BOM Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="Horse TV" tvg-logo="" group-title="Generalistas"" tvg-name="Horse TV",Horse TV
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="Nautical Channel" tvg-logo="" group-title="Generalistas"" tvg-name="Nautical Channel",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8?utm_source=chatgpt.com
+
 #EXTINF:-1 tvg-id="Nortevision" tvg-logo="https://diretele.com/wp-content/uploads/2020/09/NORTEvision-100x70.png" group-title="Generalistas" tvg-name="Nortevision",Nortevision
 http://amaru.dyndns.org:8870/0.m3u8
 
