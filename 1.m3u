@@ -571,16 +571,16 @@ https://live.telemadrid.cross-media.es/6389770474112/eu-central-1/6416060453001/
 #EXTINF:-1 tvg-id="cmm" tvg-logo="https://i.postimg.cc/c4nPFvTT/cmm.jpg" group-title="Generalistas" tvg-name="cmm",cmm
 https://cmmlv1ta.cdn.mangomolo.com/cmm/smil:cmm.stream.smil/index.m3u8
 
-#EXTINF:-1 tvg-id="Andalucía TV" tvg-logo="" group-title="Generalistas" tvg-name="Andalucía TV",Andalucía TV
+#EXTINF:-1 tvg-id="Andalucía TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSUkAhIaZ3AsN-iO8mi3D7swnahGT_-tyrLqbltcM9PA&s=10" group-title="Generalistas" tvg-name="Andalucía TV",Andalucía TV
 http://90.163.85.113:8093/stream/38/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal Sur" tvg-logo="" group-title="Generalistas" tvg-name="Canal Sur",Canal Sur
+#EXTINF:-1 tvg-id="Canal Sur" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJp2d4C_YKoQ-SFmZQCLjeP05foVyu6XIvG-Bmg6SCbw&s=10" group-title="Generalistas" tvg-name="Canal Sur",Canal Sur
 http://90.163.85.113:8093/stream/34/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal Sur 2" tvg-logo="" group-title="Generalistas" tvg-name="Canal Sur 2",Canal Sur 2
+#EXTINF:-1 tvg-id="Canal Sur 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLQoz1HUTnzCwFnJfzNuwt_b2csSAcP231Te7-bRpz9Q&s=10" group-title="Generalistas" tvg-name="Canal Sur 2",Canal Sur 2
 http://90.163.85.113:8093/stream/31/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal Sur Noticias" tvg-logo="" group-title="Generalistas" tvg-name="Canal Sur Noticias",Canal Sur Noticias
+#EXTINF:-1 tvg-id="Canal Sur Noticias" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5VDsuGPhRDNjQyUPD6p3-NErvwMj0Wf-4HasUNXn8jw&s=10" group-title="Generalistas" tvg-name="Canal Sur Noticias",Canal Sur Noticias
 https://rtva-channel42.flumotion.cloud/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-logo="https://i.postimg.cc/ZKdkzVdb/canalsur.jpg" group-title="Generalistas" tvg-name="Canal Sur Andalucía",Canal Sur Andalucía
