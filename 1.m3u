@@ -385,6 +385,9 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m
 #EXTINF:-1 tvg-id="Canal ViX" tvg-logo="https://i.postimg.cc/c4G2bgNQ/Vi-X.jpg" group-title="Generalistas"" tvg-name="Canal ViX",Canal ViX
 https://aka-live1050.delivery.roku.com/c811b72a-67be-483a-a5ef-a8de42d496ec/t2-origin/out/v1/live.m3u8
 
+#EXTINF:-1 tvg-id="ViX Cine Club" tvg-logo="https://i.postimg.cc/ZnvXmz8Q/Vi-X-Cine-Club.png" group-title="Generalistas"" tvg-name="ViX Cine Club",ViX Cine Club
+https://aka-live1050.delivery.roku.com/0f232fec-f2cc-45e0-8876-af34537103d4/t2-origin/out/v1/live.m3u8
+
 #EXTINF:-1 tvg-id="Pasiones" tvg-logo="https://i.postimg.cc/rszjG1SM/pasiones.png" group-title="Novelas" tvg-name="Pasiones",Pasiones
 http://190.93.224.42/PASIONES/index.m3u8
 
