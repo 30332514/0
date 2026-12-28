@@ -466,6 +466,9 @@ http://190.93.224.42/ESPN-6/index.m3u8
 #EXTINF:-1 tvg-id="ESPN 7" tvg-logo="https://i.postimg.cc/zGTLLL9q/ESPN-7.png" group-title="Deportivos" tvg-name="ESPN 7",ESPN 7
 http://190.93.224.42/ESPN-7/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN PREMIUM" tvg-logo="https://i.postimg.cc/MpHGwGPB/ESPN-Premium.png" group-title="Deportivos" tvg-name="ESPN PREMIUM",ESPN PREMIUM
+http://190.93.224.42/ESPN-PREMIUM/index.m3u8
+
 #EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://i.postimg.cc/nVTkLc47/r.jpg" group-title="Deportivos" tvg-name="Real Madrid TV",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043155/rmtv-es-mob/master.m3u8
 
