@@ -84,6 +84,9 @@ https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 #EXTINF:-1 tvg-id="Cable Perú TV" tvg-logo="https://i.postimg.cc/CxzR83J2/Cable-Per-TV.jpg" group-title="Generalistas" tvg-name="Cable Perú TV",Cable Perú TV
 https://video2.lhdserver.es/cableperu/live.m3u8
 
+#EXTINF:-1 tvg-id="La Tele" tvg-logo="https://i.postimg.cc/Bn7BZXJ2/latele.png" group-title="Generalistas" tvg-name="La Tele",La Tele
+http://190.93.224.42/LA-TELE/index.m3u8
+
 #EXTINF:-1 tvg-id="OK TeVe" tvg-logo="https://i.postimg.cc/WpQ58dfd/okteve.jpg" group-title="Generalistas" tvg-name="OK TeVe",OK TeVe
 https://live.obslivestream.com/oktv/video.m3u8
 
