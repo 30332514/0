@@ -179,7 +179,7 @@ https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
 https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 
 #EXTINF:-1 tvg-id="CREO TV" tvg-logo="https://i.postimg.cc/SQgfR8Kc/creotv.jpg" group-title="Generalistas" tvg-name="CREO TV",CREO TV
-https://live-evg5.tv360.bitel.com.pe/bitel/creosrt/playlist.m3u8
+https://srv1.thinkinternationalchannels.com/creotvhd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Via Televisión" tvg-logo="https://i.postimg.cc/KcMj90Cr/viatelevision.png" group-title="Generalistas" tvg-name="Via Televisión",Via Televisión
 https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
